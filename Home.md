@@ -1,3 +1,5 @@
 ## Importing this project into Idea
 
-This project was created using Jetbrains Idea as a Gradle and Kotlin project ([more info](https://www.jetbrains.com/help/idea/getting-started-with-gradle.html)). When you import this project into Idea as a Gradle project, make sure not to check "Offline work" (which won't allow the dependencies to be downloaded).
+- This project was created using Jetbrains Idea as a Gradle and Kotlin project ([more info](https://www.jetbrains.com/help/idea/getting-started-with-gradle.html)). When you import this project into Idea as a Gradle project, make sure not to check "Offline work" (which won't allow the dependencies to be downloaded).
+
+- As of Jun 24 2018, Java 10 doesn't work w/ this gradle distribution, so you can use Java 8.
