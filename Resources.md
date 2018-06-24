@@ -2,3 +2,4 @@
 - [Khan Academy Recursive functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function)
 - [Kotlin `until` vs `..`](https://kotlinlang.org/docs/reference/ranges.html)
 - [Using Jetbrains Idea to create Kotlin and gradle projects, such as this one](https://www.jetbrains.com/help/idea/getting-started-with-gradle.html)
+- [Logarithmic calculator](https://www.rapidtables.com/calc/math/Log_Calculator.html)
