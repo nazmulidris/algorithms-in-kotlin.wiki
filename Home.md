@@ -1,4 +1,4 @@
-## Importing this project into Idea
+## Importing this project into Jetbrains IntelliJ IDEA
 
 - This project was created using Jetbrains Idea as a Gradle and Kotlin project ([more info](https://www.jetbrains.com/help/idea/getting-started-with-gradle.html)). When you import this project into Idea as a Gradle project, make sure not to check "Offline work" (which won't allow the dependencies to be downloaded).
 
