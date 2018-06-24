@@ -3,3 +3,4 @@
 - [Kotlin `until` vs `..`](https://kotlinlang.org/docs/reference/ranges.html)
 - [Using Jetbrains Idea to create Kotlin and gradle projects, such as this one](https://www.jetbrains.com/help/idea/getting-started-with-gradle.html)
 - [Logarithmic calculator](https://www.rapidtables.com/calc/math/Log_Calculator.html)
+- [Logarithm wikipedia](https://en.wikipedia.org/wiki/Logarithm)
