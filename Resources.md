@@ -4,3 +4,5 @@
 - [Using Jetbrains Idea to create Kotlin and gradle projects, such as this one](https://www.jetbrains.com/help/idea/getting-started-with-gradle.html)
 - [Logarithmic calculator](https://www.rapidtables.com/calc/math/Log_Calculator.html)
 - [Logarithm wikipedia](https://en.wikipedia.org/wiki/Logarithm)
+- [Big O notation overview](https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/)
+- [Big O cheat sheet for data structures and algorithms](http://bigocheatsheet.com/)
