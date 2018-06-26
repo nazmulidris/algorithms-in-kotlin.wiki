@@ -36,7 +36,7 @@ fun containsDuplicates(list: List<String>) : Boolean {
 Deeper nested iterations will result in O(n^3), O(n^4) etc.
 
 ## O(2^n)
-O(2^n) denotes an algorithm whose growth doubles with each addition to the input data set. The growth curve of an O(2^n) function is exponential - starting off very shallow, then rising meteorically. An example of an O(2^n) function is the recursive calculation of Fibonacci numbers:
+O(2^n) denotes an algorithm whose growth doubles with each addition to the input data set. The growth curve of an O(2^n) function is exponential - starting off very shallow, then rising meteorically. Here's an example of an O(2^n) function is the recursive calculation of Fibonacci numbers.
 ```kotlin
 fun fib(number: Int): Int =
         if (number <= 1) number
