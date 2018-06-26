@@ -6,3 +6,4 @@
 - [Logarithm wikipedia](https://en.wikipedia.org/wiki/Logarithm)
 - [Big O notation overview](https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/)
 - [Big O cheat sheet for data structures and algorithms](http://bigocheatsheet.com/)
+- [Fibonacci number algorithm optimizations](https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/)
