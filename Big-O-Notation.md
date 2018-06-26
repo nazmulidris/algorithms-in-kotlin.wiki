@@ -20,12 +20,16 @@ The example above demonstrates how Big O favours the worst-case performance scen
 ## O(n^2)
 O(n^2) represents an algorithm whose performance is directly proportional to the square of the size of the input data set. This is common with algorithms that involve nested iterations over the data set such as the example below.
 ```kotlin
-fun contains(list: List<String>, value: String): Boolean {
-    list.forEach { it ->
-        if (it == value) {
-            return true
+fun containsDuplicates(list: List<String>) : Boolean {
+    with(list) {
+        for (cursor1 in 0 until size) {
+            for (cursor2 in 0 until size) {
+                if (cursor1 != cursor2) {
+                    if (get(cursor1) == get(cursor2)) return true
+                }
+            }
         }
-    }
+    }    
     return false
 }
 ```
