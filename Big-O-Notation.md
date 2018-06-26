@@ -16,8 +16,26 @@ fun containsValue(list: List<String>, value: String): Boolean {
 } 
 ```
 The example above demonstrates how Big O favours the worst-case performance scenario; a matching string could be found during any iteration of the for loop and the function would return early, but Big O notation will always assume the upper limit where the algorithm will perform the maximum number of iterations.
+
 ## O(n^2)
+O(n^2) represents an algorithm whose performance is directly proportional to the square of the size of the input data set. This is common with algorithms that involve nested iterations over the data set. Deeper nested iterations will result in O(n^3), O(n^4) etc.
+```kotlin
+fun contains(list: List<String>, value: String): Boolean {
+    list.forEach { it ->
+        if (it == value) {
+            return true
+        }
+    }
+    return false
+}
+```
 
 ## O(2^n)
+O(2^n) denotes an algorithm whose growth doubles with each addition to the input data set. The growth curve of an O(2^n) function is exponential - starting off very shallow, then rising meteorically. An example of an O(2^n) function is the recursive calculation of Fibonacci numbers:
+```kotlin
+fun fib(number: Int): Int =
+        if (number <= 1) number
+        else fib(number - 1) + fib(number - 2)
+```
 
 ## Logarithmic
