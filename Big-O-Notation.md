@@ -1,7 +1,7 @@
 ## O(1)
 An algorithm that will always execute in the same time (or space) regardless of the size of the input data set.
 
-```kolin
+```kotlin
 fun isFirstElementNull(list: List<String?>) = list[0]==null
 ```
 
