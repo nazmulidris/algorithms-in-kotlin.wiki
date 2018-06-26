@@ -7,3 +7,4 @@
 - [Big O notation overview](https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/)
 - [Big O cheat sheet for data structures and algorithms](http://bigocheatsheet.com/)
 - [Fibonacci number algorithm optimizations](https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/)
+- [How to run Kotlin class in Gradle tasks](https://stackoverflow.com/questions/39576170/proper-way-to-run-kotlin-application-from-gradle-task)
