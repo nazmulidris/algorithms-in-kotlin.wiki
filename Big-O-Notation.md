@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [O(1)](#o1)
+- [O(n)](#on)
+- [O(n^2)](#on%5E2)
+- [O(2^n)](#o2%5En)
+- [O(log n)](#olog-n)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## O(1)
 An algorithm that will always execute in the same time (or space) regardless of the size of the input data set.
 

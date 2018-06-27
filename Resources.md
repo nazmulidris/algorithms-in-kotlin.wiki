@@ -8,3 +8,4 @@
 - [Big O cheat sheet for data structures and algorithms](http://bigocheatsheet.com/)
 - [Fibonacci number algorithm optimizations](https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/)
 - [How to run Kotlin class in Gradle task](https://stackoverflow.com/questions/39576170/proper-way-to-run-kotlin-application-from-gradle-task)
+- [Generate TOCs for MD docs easily](https://github.com/thlorenz/doctoc/blob/master/README.md)
