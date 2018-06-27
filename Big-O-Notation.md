@@ -60,4 +60,6 @@ Binary search is a technique used to search sorted data sets. It works by select
 
 This type of algorithm is described as O(log n). The iterative halving of data sets described in the binary search example produces a growth curve that peaks at the beginning and slowly flattens out as the size of the data sets increase e.g. an input data set containing 10 items takes one second to complete, a data set containing 100 items takes two seconds, and a data set containing 1000 items will take three seconds. Doubling the size of the input data set has little effect on its growth as after a single iteration of the algorithm the data set will be halved and therefore on a par with an input data set half the size. This makes algorithms like binary search extremely efficient when dealing with large data sets.
 
+Using a binary search, i.e. splitting the remaining part of an array into equal parts iteratively, will allow us to zero in on the element. At most, it will take log-base-2(n) splits to find the element, so this algorithm is in O(log n) time.
+
 For a more in-depth explanation take a look at their respective Wikipedia entries: [Big O Notation](https://en.wikipedia.org/wiki/Big_O_notation), [Logarithms](https://en.wikipedia.org/wiki/Logarithm).
