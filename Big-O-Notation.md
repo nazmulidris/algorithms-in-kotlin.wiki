@@ -63,7 +63,10 @@ fun fib(number: Int): Int =
 
 It will continue to halve the data set with each iteration until the value has been found or until it can no longer split the data set.
 
-This type of algorithm is described as O(log n). The iterative halving of data sets described in the binary search example produces a growth curve that peaks at the beginning and slowly flattens out as the size of the data sets increase. Using a binary search, i.e. splitting the remaining part of an array into equal parts iteratively, will allow us to zero in on the element. At most, it will take log-base-2(n) splits to find the element, so this algorithm is in O(log n) time.
+This type of algorithm is described as O(log n). 
+- The iterative halving of data sets described in the binary search example produces a growth curve that peaks at the beginning and slowly flattens out as the size of the data sets increase. 
+- Using a binary search, i.e. splitting the remaining part of an array into equal parts iteratively, will allow us to zero in on the element. 
+- At most, it will take log-base-2(n) splits to find the element, so this algorithm is in O(log n) time.
 
 For example if an input data set containing 10 items takes one second to complete, then
 - a data set containing 100 items takes two seconds, 
