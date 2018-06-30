@@ -56,7 +56,7 @@ fun fib(number: Int): Int =
 ```
 
 ## O(log n)
-Binary search is a technique used to search sorted data sets. It works by selecting the middle element of the data set, essentially the median, and compares it against a target value. 
+[Binary search](https://en.wikipedia.org/wiki/Binary_search_algorithm) is a technique used to search sorted data sets. It works by selecting the middle element of the data set, essentially the median, and compares it against a target value. 
 - If the values match it will return success. 
 - If the target value is higher than the value of the probe element it will take the upper half of the data set and perform the same operation against it. 
 - Likewise, if the target value is lower than the value of the probe element it will perform the operation against the lower half. 
