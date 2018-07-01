@@ -75,3 +75,6 @@ For example if an input data set containing 10 items takes one second to complet
 Doubling the size of the input data set has little effect on its growth as after a single iteration of the algorithm the data set will be halved and therefore on a par with an input data set half the size. This makes algorithms like binary search extremely efficient when dealing with large data sets.
 
 For a more in-depth explanation take a look at their respective Wikipedia entries: [Big O Notation](https://en.wikipedia.org/wiki/Big_O_notation), [Logarithms](https://en.wikipedia.org/wiki/Logarithm).
+
+## O(n * log n)
+[Binary search](https://en.wikipedia.org/wiki/Binary_search_algorithm) is a technique used to search sorted data sets. It works by selecting the middle element of the data set, essentially the median, and compares it 
