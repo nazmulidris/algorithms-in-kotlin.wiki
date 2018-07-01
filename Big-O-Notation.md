@@ -87,6 +87,13 @@ merged back, is O(log n). For each of these log n stages, about O(n) comparisons
 (after the divide phase) to compare and merge these smaller lists back into larger and larger
 lists. So it ends up being O(n) * O(log n).
 
+The following animation visually depicts how this divide and conquer algorithm works on data.
+It leverages the fact that it's inexpensive to merge two (already) sorted lists together. So,
+this algorithm recursively splits the main lists into smaller lists, until each the smallest
+list just has a single element in it. Then proceeds to merge these lists of 1 element each
+back into larger lists. Each of these larger lists are sorted as they're assembled, so this
+takes advantage of merging two smaller sorted lists into a larger list.
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Merge_sort_animation2.gif"></img>
 
 ```kotlin
