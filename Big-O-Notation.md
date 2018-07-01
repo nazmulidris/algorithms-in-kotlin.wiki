@@ -91,9 +91,9 @@ fun binarySearch(item: String, list: List<String>): Boolean {
 
     // split and recurse
     return if (item < probeItem) {
-        binarySearch(item, list.subList(0, probeIndex), stats)
+        binarySearch(item, list.subList(0, probeIndex))
     } else {
-        binarySearch(item, list.subList(probeIndex, size), stats)
+        binarySearch(item, list.subList(probeIndex, size))
     }
 }
 ```
@@ -164,5 +164,67 @@ fun merge(leftList: MutableList<String>, rightList: MutableList<String>):
     }
 
     return result
+}
+```
+
+[Quick sort](https://www.geeksforgeeks.org/quick-sort/) is another divide and conquer algorithm
+with better performance than merge sort. Unlike merge sort, this algorithm performs a one pass
+mini sort on a portion of the list, before splitting it. This is different than merge sort, 
+where the list is split in half recursively and the sorting occurs during the merge phase.
+
+In quick sort, the list is partitioned by picking an arbitrary value (a pivot value), which is 
+typically the last element of the list itself. This partition function then puts all the values
+that are smaller than it to the left of the list, and the ones higher than it to the right of
+the list, then is moved into the correct position in the list (not necessarily the middle). Then
+recursively, the list is split to the left and right of this pivot, until there's nothing left to
+split.
+
+```kotlin
+/** O(n * log(n)) */
+fun quick_sort(list: MutableList<Int>,
+               startIndex: Int = 0,
+               endIndex: Int = list.size - 1) {
+    if (startIndex < endIndex) {
+        val pivotIndex = partition(list, startIndex, endIndex)
+        quick_sort(list, startIndex, pivotIndex - 1) // Before pivot index
+        quick_sort(list, pivotIndex + 1, endIndex) // After pivot index
+    }
+}
+
+/**
+ * This function takes last element as pivot, places the pivot element at its correct position in
+ * sorted list, and places all smaller (smaller than pivot) to left of pivot and all greater
+ * elements to right of pivot */
+fun partition(list: MutableList<Int>,
+              startIndex: Int = 0,
+              endIndex: Int = list.size - 1): Int {
+    // Element to be placed at the correct position in the list
+    val pivotValue = list[endIndex]
+
+    // Index of smaller element
+    var smallerElementIndex = startIndex
+
+    // Make a single pass through the list
+    for (index in startIndex until endIndex) {
+        // If current element is smaller than equal to pivotValue then swap it w/
+        // the element at smallerElementIndex
+        val valueAtIndex = list[index]
+        if (valueAtIndex < pivotValue) {
+            list.swap(smallerElementIndex, index)
+            smallerElementIndex++
+        }
+    }
+
+    // Finally move the pivotValue into the right place on the list
+    list.swap(smallerElementIndex, endIndex)
+
+    // Return the index just after where the pivot value ended up
+    return smallerElementIndex
+}
+
+fun MutableList<Int>.swap(index1: Int, index2: Int) {
+    val tmp = this[index1] // 'this' corresponds to the list
+    this[index1] = this[index2]
+    this[index2] = tmp
 }
 ```
