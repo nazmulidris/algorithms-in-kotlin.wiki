@@ -87,7 +87,7 @@ merged back, is O(log n). For each of these log n stages, about O(n) comparisons
 (after the divide phase) to compare and merge these smaller lists back into larger and larger
 lists. So it ends up being O(n) * O(log n).
 
-<img src="https://en.wikipedia.org/wiki/Merge_sort#/media/File:Merge_sort_animation2.gif"></img>
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Merge_sort_animation2.gif"></img>
 
 ```kotlin
 /** O(n * log(n)) */
