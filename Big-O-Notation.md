@@ -7,6 +7,7 @@
 - [O(n^2)](#on%5E2)
 - [O(2^n)](#o2%5En)
 - [O(log n)](#olog-n)
+- [O(n * log n)](#on--log-n)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -77,4 +78,60 @@ Doubling the size of the input data set has little effect on its growth as after
 For a more in-depth explanation take a look at their respective Wikipedia entries: [Big O Notation](https://en.wikipedia.org/wiki/Big_O_notation), [Logarithms](https://en.wikipedia.org/wiki/Logarithm).
 
 ## O(n * log n)
-[Binary search](https://en.wikipedia.org/wiki/Binary_search_algorithm) is a technique used to search sorted data sets. It works by selecting the middle element of the data set, essentially the median, and compares it 
+[Merge sort](https://en.wikipedia.org/wiki/Merge_sort) is an algorithm that is n * log n in runtime
+complexity. It's a divide and conquer algorithm that splits a given list in half recursively, until
+each list only has 1 element in it. Then it merges these lists back into one big list by sorting
+each one of these smaller lists and merging them back up into larger and larger lists. The number
+of stages of the divide and conquer phase where the main list is recursively split and then
+merged back, is O(log n). For each of these log n stages, about O(n) comparisons need to be made
+(after the divide phase) to compare and merge these smaller lists back into larger and larger
+lists. So it ends up being O(n) * O(log n).
+
+```kotlin
+/** O(n * log(n)) */
+fun merge_sort(list: MutableList<String>): MutableList<String> {
+    // Can't split lists anymore, so stop recursion
+    val length = list.size
+    if (length <= 1) return list
+
+    // Split the list into two and recurse (divide)
+    val middleIndex = length / 2
+    val leftList = merge_sort(list.subList(0, middleIndex), stats)
+    val rightList = merge_sort(list.subList(middleIndex, length), stats)
+
+    // Merge the left and right lists (conquer)
+    return merge(leftList, rightList, stats)
+}
+
+fun merge(leftList: MutableList<String>, rightList: MutableList<String>, stats: RuntimeStats): MutableList<String> {
+    val result = mutableListOf<String>()
+    var leftIndex = 0
+    var rightIndex = 0
+
+    while (leftIndex < leftList.size && rightIndex < rightList.size) {
+        val lhs = leftList[leftIndex]
+        val rhs = rightList[rightIndex]
+        if (lhs < rhs) {
+            result.add(lhs)
+            leftIndex++
+        } else {
+            result.add(rhs)
+            rightIndex++
+        }
+    }
+
+    // Copy remaining elements of leftList (if any) into the result
+    while (leftIndex < leftList.size) {
+        result.add(leftList[leftIndex])
+        leftIndex++
+    }
+
+    // Copy remaining elements of rightList (if any) into the result
+    while (rightIndex < rightList.size) {
+        result.add(rightList[rightIndex])
+        rightIndex++
+    }
+
+    return result
+}
+```
