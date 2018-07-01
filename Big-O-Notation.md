@@ -105,14 +105,14 @@ fun merge_sort(list: MutableList<String>): MutableList<String> {
 
     // Split the list into two and recurse (divide)
     val middleIndex = length / 2
-    val leftList = merge_sort(list.subList(0, middleIndex), stats)
-    val rightList = merge_sort(list.subList(middleIndex, length), stats)
+    val leftList = merge_sort(list.subList(0, middleIndex))
+    val rightList = merge_sort(list.subList(middleIndex, length))
 
     // Merge the left and right lists (conquer)
-    return merge(leftList, rightList, stats)
+    return merge(leftList, rightList)
 }
 
-fun merge(leftList: MutableList<String>, rightList: MutableList<String>, stats: RuntimeStats): MutableList<String> {
+fun merge(leftList: MutableList<String>, rightList: MutableList<String>): MutableList<String> {
     val result = mutableListOf<String>()
     var leftIndex = 0
     var rightIndex = 0
