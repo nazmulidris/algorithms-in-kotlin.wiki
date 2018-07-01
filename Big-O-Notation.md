@@ -8,6 +8,8 @@
 - [O(2^n)](#o2%5En)
 - [O(log n)](#olog-n)
 - [O(n * log n)](#on--log-n)
+  - [Merge Sort](#merge-sort)
+  - [Quick Sort](#quick-sort)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -99,6 +101,9 @@ fun binarySearch(item: String, list: List<String>): Boolean {
 ```
 
 ## O(n * log n)
+
+### Merge Sort
+
 [Merge sort](https://en.wikipedia.org/wiki/Merge_sort) is an algorithm that is n * log n in runtime
 complexity. It's a divide and conquer algorithm that splits a given list in half recursively, until
 each list only has 1 element in it. Then it merges these lists back into one big list by sorting
@@ -166,6 +171,8 @@ fun merge(leftList: MutableList<String>, rightList: MutableList<String>):
     return result
 }
 ```
+
+### Quick Sort
 
 [Quick sort](https://www.geeksforgeeks.org/quick-sort/) is another divide and conquer algorithm
 with better performance than merge sort. Unlike merge sort, this algorithm performs a one pass
