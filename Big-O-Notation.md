@@ -175,9 +175,13 @@ fun merge(leftList: MutableList<String>, rightList: MutableList<String>):
 ### Quick Sort
 
 [Quick sort](https://www.geeksforgeeks.org/quick-sort/) is another divide and conquer algorithm
-with better performance than merge sort. Unlike merge sort, this algorithm performs a one pass
-mini sort on a portion of the list, before splitting it. This is different than merge sort, 
-where the list is split in half recursively and the sorting occurs during the merge phase.
+with better performance than merge sort. The main difference between quick sort and merge sort is 
+that for quick sort, all the "heavy" lifting is done while the list is being split in two, 
+whereas with merge sort, we simply split the list in two and worry about sorting it later.
+
+Unlike merge sort, this algorithm performs a one pass mini sort on a portion of the list, before 
+splitting it. This is different than merge sort, where the list is split in half recursively and
+the sorting occurs during the merge phase.
 
 In quick sort, the list is partitioned by picking an arbitrary value (a pivot value), which is 
 typically the last element of the list itself. This partition function then puts all the values
