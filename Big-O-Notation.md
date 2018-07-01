@@ -77,6 +77,27 @@ Doubling the size of the input data set has little effect on its growth as after
 
 For a more in-depth explanation take a look at their respective Wikipedia entries: [Big O Notation](https://en.wikipedia.org/wiki/Big_O_notation), [Logarithms](https://en.wikipedia.org/wiki/Logarithm).
 
+```kotlin
+fun binarySearch(item: String, list: List<String>): Boolean {
+    // exit condition
+    if (list.size == 1) {
+        return list[0] == item
+    }
+
+    // setup probe
+    val size = list.size
+    val probeIndex = size / 2
+    val probeItem = list[probeIndex]
+
+    // split and recurse
+    return if (item < probeItem) {
+        binarySearch(item, list.subList(0, probeIndex), stats)
+    } else {
+        binarySearch(item, list.subList(probeIndex, size), stats)
+    }
+}
+```
+
 ## O(n * log n)
 [Merge sort](https://en.wikipedia.org/wiki/Merge_sort) is an algorithm that is n * log n in runtime
 complexity. It's a divide and conquer algorithm that splits a given list in half recursively, until
