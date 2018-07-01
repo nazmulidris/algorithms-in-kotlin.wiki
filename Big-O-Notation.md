@@ -112,7 +112,8 @@ fun merge_sort(list: MutableList<String>): MutableList<String> {
     return merge(leftList, rightList)
 }
 
-fun merge(leftList: MutableList<String>, rightList: MutableList<String>): MutableList<String> {
+fun merge(leftList: MutableList<String>, rightList: MutableList<String>): 
+        MutableList<String> {
     val result = mutableListOf<String>()
     var leftIndex = 0
     var rightIndex = 0
