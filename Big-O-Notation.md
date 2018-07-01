@@ -186,6 +186,9 @@ the list, then is moved into the correct position in the list (not necessarily t
 recursively, the list is split to the left and right of this pivot, until there's nothing left to
 split.
 
+This algorithm has really low memory footprint, since the items are swapped in place in the same
+array, unlike merge sort, which can take up more memory.
+
 ```kotlin
 /** O(n * log(n)) */
 fun quick_sort(list: MutableList<Int>,
