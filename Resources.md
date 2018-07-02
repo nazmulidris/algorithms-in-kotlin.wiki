@@ -16,6 +16,7 @@
 - [Hash tables](https://brilliant.org/wiki/hash-tables/)
 - [Hash functions](https://algs4.cs.princeton.edu/34hash/)
 - [Counting sort](https://brilliant.org/wiki/counting-sort/)
+- [Radix and Counting sort MIT](https://courses.csail.mit.edu/6.006/spring11/rec/rec11.pdf)
 
 ## Math
 - [Khan Academy Recursive functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function)
