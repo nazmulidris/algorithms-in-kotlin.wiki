@@ -229,6 +229,12 @@ If the pivot point is in the middle of all the values in the set each time, the 
 approaches O(n * log n). However, if it is close to one of the minimum or maximum each time it
 approaches its worst case O(n^2), although this is rare.
 
+It's true that the worst case runtime for quick sort is higher (in the case of pre-sorted data, 
+or data that's inverse sorted), but this case is very rare, and in fact, quick sort outperforms 
+merge sort (on average) for reasonably randomized data. This is due to its cache performance and 
+the simplicity of the operations involved in the innermost loop. Overall, these advantages make
+quick sort 2-3 times faster (on average) than merge sort for large data sets.
+
 ```kotlin
 /** O(n * log(n)) */
 fun quick_sort(list: MutableList<Int>,
