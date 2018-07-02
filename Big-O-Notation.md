@@ -190,6 +190,12 @@ the list, then is moved into the correct position in the list (not necessarily t
 recursively, the list is split to the left and right of this pivot, until there's nothing left to
 split.
 
+For quick sort, when you divide the list into two, you pick a pivot point (typically the last
+element of the array) and then all the elements smaller than it get moved to the left of it, and
+all of those larger than it get moved to the right of it, so the pivot point is effectively
+moved to its ultimate sorted position, and then the routine gets called recursively on all of the
+elements to the left and the right of the pivot point, until the whole list is sorted.
+
 This algorithm has really low memory footprint, since the items are swapped in place in the same
 array, unlike merge sort, which can take up more memory.
 
