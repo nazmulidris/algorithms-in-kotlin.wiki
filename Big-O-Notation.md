@@ -4,6 +4,7 @@
 
 - [O(1)](#o1)
 - [O(n)](#on)
+  - [Counting sort](#counting-sort)
 - [O(n^2)](#on%5E2)
   - [Detect duplicates](#detect-duplicates)
   - [Bubble sort](#bubble-sort)
