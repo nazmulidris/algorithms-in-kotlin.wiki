@@ -20,6 +20,7 @@
 - [Logarithmic calculator](https://www.rapidtables.com/calc/math/Log_Calculator.html)
 - [Logarithm wikipedia](https://en.wikipedia.org/wiki/Logarithm)
 - [Fibonacci number algorithm optimizations](https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/)
+- [Modulo function](https://en.wikipedia.org/wiki/Modulo_operation)
 
 ## Big-O Notation
 - [Asymptotic complexity / Big O Notation](https://brilliant.org/wiki/big-o-notation/)
