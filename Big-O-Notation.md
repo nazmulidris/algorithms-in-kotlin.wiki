@@ -50,6 +50,13 @@ order, for instance). Unlike other sorting algorithms, such as merge sort, count
 - Any comparison based sorting algorithm requires O(n * log n) comparisons.
 - Counting sort has a running time of O(n) when the length of the input list is not much smaller 
 than the largest key value, k, in the list.
+- The space-time complexity of counting sort really amounts to a combination of both 
+the number of elements to be sorted, n, and the range between the largest and smallest element, 
+or k. The true Big O notation of counting sort is O(n + k). However, counting sort is generally 
+only ever used if k isn’t larger than n; in other words, if the range of input values isn’t 
+greater than the number of values to be sorted. In that scenario, the complexity of counting 
+sort is much closer to O(n), making it a linear sorting algorithm.
+
 Counting sort can be used as a subroutine for other, more powerful, sorting algorithms such as
 radix sort.
 
