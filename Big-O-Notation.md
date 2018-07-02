@@ -71,6 +71,19 @@ fun counting_sort(list: MutableList<Int>) {
 }
 ```
 
+Counting sort has a O(k+n) running time.
+
+- The first loop goes through A, which has n elements. This step has a O(n) running time. k is 
+the highest value in this list + 1.
+- The second loop iterates over k, so this step has a running time of O(k).
+- The third loop iterates through A, and this has a running time of O(n).
+Therefore, the counting sort algorithm has a running time of O(k+n).
+
+Counting sort is efficient if the range of input data, k, is not significantly greater than the
+number of objects to be sorted, n. 
+
+Counting sort is a stable sort with a space complexity of O(k+n).
+
 ## O(n^2)
 O(n^2) represents an algorithm whose performance is directly proportional to the square of the
 size of the input data set. This is common with algorithms that involve nested iterations over
