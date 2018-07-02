@@ -3,10 +3,10 @@
 
 
 - [CS Fundamentals](#cs-fundamentals)
-    - [Math](#math)
-    - [Big-O Notation](#big-o-notation)
-  - [Kotlin](#kotlin)
-  - [Markdown utilities](#markdown-utilities)
+- [Math](#math)
+- [Big-O Notation](#big-o-notation)
+- [Kotlin](#kotlin)
+- [Markdown utilities](#markdown-utilities)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -15,21 +15,21 @@
 - [Radix sort](https://brilliant.org/wiki/radix-sort/)
 - [Hash tables](https://brilliant.org/wiki/hash-tables/)
 
-#### Math
+## Math
 - [Khan Academy Recursive functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function)
 - [Logarithmic calculator](https://www.rapidtables.com/calc/math/Log_Calculator.html)
 - [Logarithm wikipedia](https://en.wikipedia.org/wiki/Logarithm)
 - [Fibonacci number algorithm optimizations](https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/)
 
-#### Big-O Notation
+## Big-O Notation
 - [Asymptotic complexity / Big O Notation](https://brilliant.org/wiki/big-o-notation/)
 - [Big O notation overview](https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/)
 - [Big O cheat sheet for data structures and algorithms](http://bigocheatsheet.com/)
 
-### Kotlin
+## Kotlin
 - [Using Jetbrains Idea to create Kotlin and gradle projects, such as this one](https://www.jetbrains.com/help/idea/getting-started-with-gradle.html)
 - [How to run Kotlin class in Gradle task](https://stackoverflow.com/questions/39576170/proper-way-to-run-kotlin-application-from-gradle-task)
 - [Kotlin `until` vs `..`](https://kotlinlang.org/docs/reference/ranges.html)
 
-### Markdown utilities
+## Markdown utilities
 - [Generate TOCs for MD docs easily](https://github.com/thlorenz/doctoc/blob/master/README.md)
