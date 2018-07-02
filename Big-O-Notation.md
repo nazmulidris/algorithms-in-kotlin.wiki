@@ -201,6 +201,10 @@ to the right until the entire list is sorted.
 This algorithm has really low memory footprint, since the items are swapped in place in the same
 array, unlike merge sort, which can take up more memory.
 
+If the pivot point is in the middle of all the values in the set each time, the runtime
+approaches O(n * log n). However, if it is close to one of the minimum or maximum each time it
+approaches its worst case O(n^2), although this is rare.
+
 ```kotlin
 /** O(n * log(n)) */
 fun quick_sort(list: MutableList<Int>,
