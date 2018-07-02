@@ -46,7 +46,7 @@ non-negative integer key, for example, an array, sometimes called a list, of pos
 could have keys that are just the value of the integer as the key, or a list of words could have
 keys assigned to them by some scheme mapping the alphabet to integers (to sort in alphabetical
 order, for instance). Unlike other sorting algorithms, such as merge sort, counting sort is an
-integer sorting algorithm, not a comparison based algorithm. 
+*integer sorting* algorithm, **not** a *comparison based* algorithm. 
 - Any comparison based sorting algorithm requires O(n * log n) comparisons.
 - Counting sort has a running time of O(n) when the length of the input list is not much smaller 
 than the largest key value, k, in the list.
