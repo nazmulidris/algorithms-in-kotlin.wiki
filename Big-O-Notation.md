@@ -39,6 +39,38 @@ string could be found during any iteration of the for loop and the function woul
 but Big O notation will always assume the upper limit where the algorithm will perform the maximum
 number of iterations.
 
+### Counting sort
+Counting sort is an efficient algorithm for sorting an array of elements that each have a
+non-negative integer key, for example, an array, sometimes called a list, of positive integers
+could have keys that are just the value of the integer as the key, or a list of words could have
+keys assigned to them by some scheme mapping the alphabet to integers (to sort in alphabetical
+order, for instance). Unlike other sorting algorithms, such as merge sort, counting sort is an
+integer sorting algorithm, not a comparison based algorithm. 
+- Any comparison based sorting algorithm requires O(n * log n) comparisons.
+- Counting sort has a running time of O(n) when the length of the input list is not much smaller 
+than the largest key value, k, in the list.
+Counting sort can be used as a subroutine for other, more powerful, sorting algorithms such as
+radix sort.
+
+```kotlin
+fun counting_sort(list: MutableList<Int>) {
+    // Create temp array to count the # occurrences of each value in the list
+    // - The index of the countingArray maps to values of items in the list
+    // - countingArray[index] maps to # occurrences of that value
+    val countingArray = IntArray(if (list.max() == null) 0 else list.max()!! + 1)
+    for (item in list) countingArray[item]++
+
+    // Regenerate the list using the countingArray
+    var cursor = 0
+    for (index in 0 until countingArray.size) {
+        val value = index
+        val numberOfOccurrences = countingArray[index]
+        if (numberOfOccurrences > 0)
+            repeat(numberOfOccurrences) {list[cursor++] = value}
+    }
+}
+```
+
 ## O(n^2)
 O(n^2) represents an algorithm whose performance is directly proportional to the square of the
 size of the input data set. This is common with algorithms that involve nested iterations over
