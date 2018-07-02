@@ -4,8 +4,8 @@
 
 - [O(1)](#o1)
 - [O(n)](#on)
-- [O(n^2)](#on%5E2)
-- [O(2^n)](#o2%5En)
+- [O(n^2)](#on^2)
+- [O(2^n)](#o2^n)
 - [O(log n)](#olog-n)
 - [O(n * log n)](#on--log-n)
   - [Merge Sort](#merge-sort)
