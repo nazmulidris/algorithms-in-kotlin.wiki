@@ -57,6 +57,32 @@ fun containsDuplicates(list: List<String>) : Boolean {
 ```
 Deeper nested iterations will result in O(n^3), O(n^4) etc.
 
+Here's an example of Bubble sort which is also O(n^2). For a list size of 4, this creates 6 
+comparisons and up to 6 swaps (which is `(4-1)!`). More 
+info on [factorial functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function). 
+
+In the first pass of the `x` loop, this simplistic algorithm bubbles the highest / lowest item
+to the top of the list. Then it does `x+1 .. size-1` loops (for each subsequent pass of the `x` 
+loop) to bubble the highest / lowest remaining item to the rest of the array indices.
+
+```kotlin
+fun bubble_sort(list: MutableList<String>, stats: RuntimeStats) {
+    val size = list.size
+    for (x in 0 until size) {
+        for (y in x + 1 until size) {
+            with(list) {
+                if (get(y) < get(x)) {
+                    val larger = get(y) // save larger value
+                    val smaller = get(x) // save smaller value
+                    set(x, larger)
+                    set(y, smaller)
+                }
+            }
+        }
+    }
+}
+```
+
 ## O(2^n)
 O(2^n) denotes an algorithm whose growth doubles with each addition to the input data set.
 The growth curve of an O(2^n) function is exponential - starting off very shallow, then

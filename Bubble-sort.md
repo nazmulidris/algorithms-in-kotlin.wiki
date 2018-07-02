@@ -1,6 +1,9 @@
-For a list size of 4, this creates 6 comparisons and up to 6 swaps (which is `(4-1)!`). More info on [factorial functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function). 
+For a list size of 4, this creates 6 comparisons and up to 6 swaps (which is `(4-1)!`). More 
+info on [factorial functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function). 
 
-In the first pass of the `x` loop, this simplistic algorithm bubbles the highest / lowest item to the top of the list. Then it does `x+1 .. size-1` loops (for each subsequent pass of the `x` loop) to bubble the highest / lowest remaining item to the rest of the array indices.
+In the first pass of the `x` loop, this simplistic algorithm bubbles the highest / lowest item
+to the top of the list. Then it does `x+1 .. size-1` loops (for each subsequent pass of the `x` 
+loop) to bubble the highest / lowest remaining item to the rest of the array indices.
 
 ```kotlin
 fun main(args: Array<String>) {
