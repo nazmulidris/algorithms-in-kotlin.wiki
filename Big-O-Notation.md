@@ -131,11 +131,12 @@ fun binarySearch(item: String, list: List<String>): Boolean {
 [Merge sort](https://en.wikipedia.org/wiki/Merge_sort) is an algorithm that is n * log n in runtime
 complexity. It's a divide and conquer algorithm that splits a given list in half recursively, until
 each list only has 1 element in it. Then it merges these lists back into one big list by sorting
-each one of these smaller lists and merging them back up into larger and larger lists. The number
-of stages of the divide and conquer phase where the main list is recursively split and then
-merged back, is O(log n). For each of these log n stages, about O(n) comparisons need to be made
-(after the divide phase) to compare and merge these smaller lists back into larger and larger
-lists. So it ends up being O(n) * O(log n).
+each one of these smaller lists and merging them back up into larger and larger lists. 
+- The number of stages of the divide and conquer phase where the main list is recursively split 
+and then merged back, is O(log n). 
+- For each O(log n) stage, about O(n) comparisons need to be made (after the divide phase) to 
+compare and merge these smaller lists back into larger and larger lists.
+- So it ends up being O(n * log n).
 
 The following animation visually depicts how this divide and conquer algorithm works on data.
 It leverages the fact that it's inexpensive to merge two (already) sorted lists together. So,
