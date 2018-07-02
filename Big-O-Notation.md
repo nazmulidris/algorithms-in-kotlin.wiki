@@ -41,6 +41,7 @@ number of iterations.
 O(n^2) represents an algorithm whose performance is directly proportional to the square of the
 size of the input data set. This is common with algorithms that involve nested iterations over
 the data set such as the example below.
+### Detect duplicates
 ```kotlin
 fun containsDuplicates(list: List<String>) : Boolean {
     with(list) {
@@ -57,6 +58,7 @@ fun containsDuplicates(list: List<String>) : Boolean {
 ```
 Deeper nested iterations will result in O(n^3), O(n^4) etc.
 
+### Bubble sort
 Here's an example of Bubble sort which is also O(n^2). For a list size of 4, this creates 6 
 comparisons and up to 6 swaps (which is `(4-1)!`). More 
 info on [factorial functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function). 
