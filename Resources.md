@@ -20,6 +20,7 @@
 
 ## Data Structures
 - [Graphs and DFS, BFS](https://www.geeksforgeeks.org/graph-and-its-representations/)
+- [Graphs in Java](https://www.geeksforgeeks.org/graph-and-its-representations/)
 
 ## Math
 - [Khan Academy Recursive functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function)
