@@ -18,6 +18,9 @@
 - [Counting sort](https://brilliant.org/wiki/counting-sort/)
 - [Radix and Counting sort MIT](https://courses.csail.mit.edu/6.006/spring11/rec/rec11.pdf)
 
+## Data Structures
+- [Graphs and DFS, BFS](https://www.geeksforgeeks.org/graph-and-its-representations/)
+
 ## Math
 - [Khan Academy Recursive functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function)
 - [Logarithmic calculator](https://www.rapidtables.com/calc/math/Log_Calculator.html)
