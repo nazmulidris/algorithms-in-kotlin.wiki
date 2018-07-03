@@ -22,6 +22,7 @@
 - [Graphs, DFS, BFS in Java](https://www.geeksforgeeks.org/graph-and-its-representations/)
 - [Graphs - DFS in Java](https://www.geeksforgeeks.org/iterative-depth-first-traversal/)
 - [Graphs - BFS in Java](https://www.geeksforgeeks.org/breadth-first-search-or-bfs-for-a-graph/)
+- [Stack vs Queue visualized](https://stackoverflow.com/a/35031174/2085356)
 
 ## Math
 - [Khan Academy Recursive functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function)
