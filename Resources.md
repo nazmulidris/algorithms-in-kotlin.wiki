@@ -19,8 +19,9 @@
 - [Radix and Counting sort MIT](https://courses.csail.mit.edu/6.006/spring11/rec/rec11.pdf)
 
 ## Data Structures
-- [Graphs and DFS, BFS](https://www.geeksforgeeks.org/graph-and-its-representations/)
-- [Graphs in Java](https://www.geeksforgeeks.org/graph-and-its-representations/)
+- [Graphs, DFS, BFS in Java](https://www.geeksforgeeks.org/graph-and-its-representations/)
+- [Graphs - DFS in Java](https://www.geeksforgeeks.org/iterative-depth-first-traversal/)
+- [Graphs - BFS in Java](https://www.geeksforgeeks.org/breadth-first-search-or-bfs-for-a-graph/)
 
 ## Math
 - [Khan Academy Recursive functions](https://www.khanacademy.org/computing/computer-science/algorithms/recursive-algorithms/a/the-factorial-function)
