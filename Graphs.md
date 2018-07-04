@@ -21,7 +21,7 @@ Here's an image of an undirected graph.
 
 ```kotlin
 /**
- * 
+ * [More info](https://www.geeksforgeeks.org/graph-and-its-representations/).
  */
 class Graph<T> {
     val adjacencyList: MutableMap<T, LinkedList<T>> = mutableMapOf()
