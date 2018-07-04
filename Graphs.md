@@ -1,0 +1,158 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Undirected graphs](#undirected-graphs)
+  - [BFS](#bfs)
+  - [DFS](#dfs)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Undirected graphs
+
+Here's code in Kotlin that describes undirected graphs with and adjacency list to represent the
+edges. For more info, checkout this
+[website](https://www.geeksforgeeks.org/graph-and-its-representations/). The adjacency list is
+stored in a `MutableMap`, which holds a `LinkedList` of nodes. A node / vertex in this graph can
+of any class (`T`).
+
+```kotlin
+/**
+ * 
+ */
+class Graph<T> {
+    val adjacencyList: MutableMap<T, LinkedList<T>> = mutableMapOf()
+
+    fun addEdge(src: T, dest: T) {
+        adjacencyList[src] = adjacencyList[src] ?: LinkedList()
+        adjacencyList[src]?.add(dest)
+        adjacencyList[dest] = adjacencyList[dest] ?: LinkedList()
+        adjacencyList[dest]?.add(src)
+    }
+
+    override fun toString(): String = StringBuffer().apply {
+        for (key in adjacencyList.keys) {
+            append("$key -> ")
+            append(adjacencyList[key]?.joinToString(prefix = "[", postfix = "]\n"))
+        }
+    }.toString()
+}
+```
+
+### BFS
+To do a breadth first traversal of the graph, here's some code that uses a Queue (FIFO).
+
+```kotlin
+/**
+ * Breadth first traversal leverages a [Queue] (FIFO).
+ */
+fun <T> bfs_traversal(graph: Graph<T>, startNode: T, maxDepth: Int): String {
+    // Mark all the vertices / nodes as not visited
+    val visitedMap = mutableMapOf<T, Boolean>().apply {
+        graph.adjacencyList.keys.forEach { node -> put(node, false) }
+    }
+    // Keep track of the depth of each node, so that more than maxDepth nodes aren't visited
+    val depthMap = mutableMapOf<T, Int>().apply {
+        graph.adjacencyList.keys.forEach { node -> put(node, Int.MAX_VALUE) }
+    }
+
+    // Create a queue for BFS
+    val queue: Queue<T> = LinkedList()
+
+    // Init step - mark the current node as visited and enqueue it
+    startNode.also { node ->
+        queue.add(node)
+        visitedMap[node] = true
+        depthMap[node] = 0
+    }
+
+    // Store the sequence in which nodes are visited, for return value
+    val result = mutableListOf<T>()
+
+    // Traverse the graph
+    while (queue.isNotEmpty()) {
+        // Get the item at the front of the queue
+        val currentNode = queue.poll()
+
+        // Check to make sure maxDepth is respected
+        if (depthMap[currentNode]!! <= maxDepth) {
+
+            // Get all the adjacent vertices of the node. For each of them:
+            // - If an adjacent has not been visited then mark it visited
+            // - Add it to the back of the queue
+            val adjacencyList = graph.adjacencyList[currentNode]
+            adjacencyList?.forEach { adjacentNode ->
+                val currentNodeHasBeenVisited = visitedMap[adjacentNode]!!
+                if (!currentNodeHasBeenVisited) {
+                    visitedMap[adjacentNode] = true
+                    depthMap[adjacentNode] = depthMap[currentNode]!! + 1
+                    queue.add(adjacentNode)
+                }
+            }
+
+            // Store this for the result
+            result.add(currentNode)
+
+        }
+
+    }
+
+    return result.joinToString()
+}
+```
+
+### DFS
+
+To do a depth first traversal of the graph, here's some code that uses a Stack (LIFO).
+
+```kotlin
+/**
+ * Depth first traversal leverages a [Stack] (LIFO).
+ *
+ * It's possible to use recursion instead of using this iterative implementation using a [Stack].
+ * Also, this algorithm is almost the same above, except for [Stack] is LIFO and [Queue] is FIFO.
+ *
+ * [More info](https://stackoverflow.com/a/35031174/2085356).
+ */
+fun <T> dfs_traversal(graph: Graph<T>, startNode: T): String {
+    // Mark all the vertices / nodes as not visited
+    val visitedNodeMap = mutableMapOf<T, Boolean>().apply {
+        graph.adjacencyList.keys.forEach { node -> put(node, false) }
+    }
+
+    // Create a queue for DFS
+    val stack: Stack<T> = Stack()
+
+    // Init step - mark the current node as visited and enqueue it
+    startNode.also { node ->
+        stack.push(node)
+        visitedNodeMap[node] = true
+    }
+
+    // Store the sequence in which nodes are visited, for return value
+    val result = mutableListOf<T>()
+
+    // Traverse the graph
+    while (stack.isNotEmpty()) {
+        // Get the top of the stack
+        val currentNode = stack.pop()
+
+        // Get all the adjacent vertices of the node. For each of them:
+        // - If an adjacent has not been visited then mark it visited
+        // - Add it to the top of the stack (push it to the top)
+        val adjacencyList = graph.adjacencyList[currentNode]
+        adjacencyList?.forEach { adjacentNode ->
+            val currentNodeHasBeenVisited = visitedNodeMap[adjacentNode]!!
+            if (!currentNodeHasBeenVisited) {
+                visitedNodeMap[adjacentNode] = true
+                stack.push(adjacentNode)
+            }
+        }
+
+        // Store this for the result
+        result.add(currentNode)
+    }
+
+    return result.joinToString()
+}
+```
