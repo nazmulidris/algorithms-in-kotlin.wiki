@@ -40,6 +40,7 @@
 - [Using Jetbrains Idea to create Kotlin and gradle projects, such as this one](https://www.jetbrains.com/help/idea/getting-started-with-gradle.html)
 - [How to run Kotlin class in Gradle task](https://stackoverflow.com/questions/39576170/proper-way-to-run-kotlin-application-from-gradle-task)
 - [Kotlin `until` vs `..`](https://kotlinlang.org/docs/reference/ranges.html)
+- [CharArray and String](https://stackoverflow.com/questions/44772937/how-can-i-convert-chararray-arraychar-to-a-string)
 
 ## Markdown utilities
 - [Generate TOCs for MD docs easily](https://github.com/thlorenz/doctoc/blob/master/README.md)
