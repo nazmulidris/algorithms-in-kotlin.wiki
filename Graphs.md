@@ -15,6 +15,9 @@ edges. For more info, checkout this
 stored in a `MutableMap`, which holds a `LinkedList` of nodes. A node / vertex in this graph can
 of any class (`T`).
 
+Here's an image of an undirected graph.
+<image src="https://cdncontribute.geeksforgeeks.org/wp-content/uploads/undirectedgraph.png"/>
+
 ```kotlin
 /**
  * 
