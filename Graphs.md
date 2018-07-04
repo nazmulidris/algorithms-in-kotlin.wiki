@@ -44,7 +44,9 @@ class Graph<T> {
 ```
 
 ### BFS
-To do a breadth first traversal of the graph, here's some code that uses a Queue (FIFO).
+To do a breadth first traversal of the graph, here's some code that uses a Queue (FIFO). The
+following implementation doesn't use recursion, and also keeps track of the depth as it's
+traversing the graph.
 
 ```kotlin
 /**
