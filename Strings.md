@@ -59,6 +59,10 @@ fun substring(str: CharArray, substr: CharArray): Any {
 }
 ```
 
+Please note that if you want to turn a Kotlin `String` into a `CharArray` you can use
+`"Hello world".toCharArray()`. Here's more info about this on 
+[stackoverflow](https://stackoverflow.com/questions/44772937/how-can-i-convert-chararray-arraychar-to-a-string).
+
 ### O(n + m) - Using a state machine
 By using a state machine that is built from the substring pattern we can come up with a much better
 algorithm to match these patterns inside our string. The idea here is not to forget what we have
