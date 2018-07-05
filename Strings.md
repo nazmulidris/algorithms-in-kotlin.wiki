@@ -9,8 +9,8 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Substring search
-It is a very common problem to search for the presence of a substring inside of a string. Lets say
-that:
+It is a very common problem to search for the presence of a substring inside of a string.
+Let's say that:
 - the string is called `str` (with length `n`)
 - the substring is `substr` (with length `m`).
 
