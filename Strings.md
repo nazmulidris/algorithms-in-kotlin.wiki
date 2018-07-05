@@ -14,7 +14,7 @@ Let's say that:
 - the string is called `str` (with length `n`)
 - the substring is `substr` (with length `m`).
 
-### Brute force approach O(n * m)
+### O(n * m) - Brute force approach
 The brute force approach to string searches is done by simply sliding the pattern along the
 string until you find a match. Every time you slide down to the next character in `str`, this
 algorithm doesn't really remember what it already knows about the string, and it essentially
@@ -58,7 +58,7 @@ fun substring(str: CharArray, substr: CharArray): Any {
 }
 ```
 
-### Using a state machine O(n + m)
+### O(n + m) - Using a state machine
 By using a state machine that is built from the substring pattern we can come up with a much better
 algorithm to match these patterns inside our string. The idea here is not to forget what we have
 already seen about the string as we iterate over each character in it. This is a streaming algorithm
