@@ -3,8 +3,8 @@
 
 
 - [Substring search](#substring-search)
-  - [Brute force approach O(n * m)](#brute-force-approach-on--m)
-  - [Using a state machine O(n + m)](#using-a-state-machine-on--m)
+  - [O(n * m) - Brute force approach](#on--m---brute-force-approach)
+  - [O(n + m) - Using a state machine](#on--m---using-a-state-machine)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
