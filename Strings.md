@@ -17,9 +17,9 @@ Let's say that:
 ### O(n * m) - Brute force approach
 The brute force approach to string searches is done by simply sliding the pattern along the
 string until you find a match. Every time you slide down to the next character in `str`, this
-algorithm doesn't really remember what it already knows about the string, and it essentially
-forgets about what it knows about the string for every n-1 attempts that it makes to match
-the substring.
+algorithm doesn't really remember what it already knows about the string (since it iterates thru
+the entire length of the string at every iteration). It essentially forgets about what it knows 
+about the string (already) for every `n-1` attempts that it makes to match the substring.
 
 ```kotlin
 /**
@@ -40,7 +40,8 @@ fun substring(str: CharArray, substr: CharArray): Any {
             val index = cursor1 + cursor2
             // If index exceeds the size of str that means substr wasn't found
             if (index > str.size - 1) break
-            // If there's a match at index between the str and substr then remember it
+            // If there's a match at index between the str and substr
+            // then remember it
             if (str[index] == substr[cursor2]) matchCount++
         }
         // Found a match
@@ -61,14 +62,19 @@ fun substring(str: CharArray, substr: CharArray): Any {
 ### O(n + m) - Using a state machine
 By using a state machine that is built from the substring pattern we can come up with a much better
 algorithm to match these patterns inside our string. The idea here is not to forget what we have
-already seen about the string as we iterate over each character in it. This is a streaming algorithm
-where we pass one character at a time (as we iterate thru the entire string) to a state machine,
-which matches the pattern in the substring. For every iteration, each character is compared with
-the character at a cursor in the substring ((which represents the state). When there's a match,
-this cursor is incremented, and at the next iteration, the next character in the pattern will be
-matched, and so on. When there's a mismatch the cursor is reset to 0. And we know a match has been
-found when the cursor equals the length of the substring. This approach is based on 
-the idea of
+already seen about the string as we iterate over each character in it. 
+
+This is a streaming algorithm where we pass one character at a time (as we iterate thru the 
+entire string) to a state maachine which matches the pattern in the substring. 
+For every iteration,
+- each character is compared with the character at a cursor (which represents the state)
+in the substring.
+- If there's a match, this cursor is incremented, and at the next iteration, the next character
+in the pattern will be matched, and so on.
+- When there's a mismatch the cursor is reset to 0.
+- And we know a match has been found when the cursor equals the length of the substring.
+
+This approach is based on the idea of
 [Deterministic Finite Automaton](https://en.wikipedia.org/wiki/Deterministic_finite_automaton).
 
 ```kotlin
