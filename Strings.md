@@ -60,7 +60,7 @@ fun substring(str: CharArray, substr: CharArray): Any {
 ```
 
 Please note that if you want to turn a Kotlin `String` into a `CharArray` you can use
-`"Hello world".toCharArray()`. Here's more info about this on 
+something like `"Hello world".toCharArray()`. Here's more info about this on 
 [stackoverflow](https://stackoverflow.com/questions/44772937/how-can-i-convert-chararray-arraychar-to-a-string).
 
 ### O(n + m) - Using a state machine
