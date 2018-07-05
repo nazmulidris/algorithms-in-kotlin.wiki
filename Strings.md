@@ -66,8 +66,8 @@ already seen about the string as we iterate over each character in it.
 
 This is a streaming algorithm where we pass one character at a time (as we iterate thru the 
 entire string) to a state maachine which matches the pattern in the substring. 
-For every iteration,
-- each character is compared with the character at a cursor (which represents the state)
+For every iteration:
+- Each character is compared with the character at a cursor (which represents the state)
 in the substring.
 - If there's a match, this cursor is incremented, and at the next iteration, the next character
 in the pattern will be matched, and so on.
