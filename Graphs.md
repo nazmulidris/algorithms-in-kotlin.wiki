@@ -57,7 +57,8 @@ fun <T> bfs_traversal(graph: Graph<T>, startNode: T, maxDepth: Int): String {
     val visitedMap = mutableMapOf<T, Boolean>().apply {
         graph.adjacencyList.keys.forEach { node -> put(node, false) }
     }
-    // Keep track of the depth of each node, so that more than maxDepth nodes aren't visited
+    // Keep track of the depth of each node, so that more than maxDepth nodes
+    // aren't visited
     val depthMap = mutableMapOf<T, Int>().apply {
         graph.adjacencyList.keys.forEach { node -> put(node, Int.MAX_VALUE) }
     }
@@ -65,7 +66,8 @@ fun <T> bfs_traversal(graph: Graph<T>, startNode: T, maxDepth: Int): String {
     // Create a queue for BFS
     val queue: Queue<T> = LinkedList()
 
-    // Init step - mark the current node as visited and add it to the tail of the queue
+    // Init step - mark the current node as visited and add it to the tail
+    // of the queue
     startNode.also { node ->
         queue.add(node)
         visitedMap[node] = true
@@ -116,8 +118,9 @@ To do a depth first traversal of the graph, here's some code that uses a Stack (
 /**
  * Depth first traversal leverages a [Stack] (LIFO).
  *
- * It's possible to use recursion instead of using this iterative implementation using a [Stack].
- * Also, this algorithm is almost the same above, except for [Stack] is LIFO and [Queue] is FIFO.
+ * It's possible to use recursion instead of using this iterative
+ * implementation using a [Stack]. Also, this algorithm is almost
+ * the same above, except for [Stack] is LIFO and [Queue] is FIFO.
  *
  * [More info](https://stackoverflow.com/a/35031174/2085356).
  */
@@ -130,7 +133,8 @@ fun <T> dfs_traversal(graph: Graph<T>, startNode: T): String {
     // Create a queue for DFS
     val stack: Stack<T> = Stack()
 
-    // Init step - mark the current node as visited and push it to the top of the stack
+    // Init step - mark the current node as visited and push it to
+    // the top of the stack
     startNode.also { node ->
         stack.push(node)
         visitedNodeMap[node] = true
