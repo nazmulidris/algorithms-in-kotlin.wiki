@@ -12,7 +12,7 @@ work" (which if checked, won't allow the gradle dependencies to be downloaded).
 - To keep track of the progress of this project, check out the
 [projects page](https://github.com/nazmulidris/algorithms-in-kotlin/projects/2).
 
-### Subpages
+## Subpages
 
 1. [[Big-O-Notation]]
 2. [[Graphs]]
