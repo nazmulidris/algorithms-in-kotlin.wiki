@@ -57,8 +57,7 @@ fun <T> bfs_traversal(graph: Graph<T>, startNode: T, maxDepth: Int): String {
     val visitedMap = mutableMapOf<T, Boolean>().apply {
         graph.adjacencyList.keys.forEach { node -> put(node, false) }
     }
-    // Keep track of the depth of each node, so that more than 
-    // maxDepth nodes aren't visited
+    // Keep track of the depth of each node, so that more than maxDepth nodes aren't visited
     val depthMap = mutableMapOf<T, Int>().apply {
         graph.adjacencyList.keys.forEach { node -> put(node, Int.MAX_VALUE) }
     }
@@ -66,7 +65,7 @@ fun <T> bfs_traversal(graph: Graph<T>, startNode: T, maxDepth: Int): String {
     // Create a queue for BFS
     val queue: Queue<T> = LinkedList()
 
-    // Init step - mark the current node as visited and enqueue it
+    // Init step - mark the current node as visited and add it to the tail of the queue
     startNode.also { node ->
         queue.add(node)
         visitedMap[node] = true
@@ -78,7 +77,7 @@ fun <T> bfs_traversal(graph: Graph<T>, startNode: T, maxDepth: Int): String {
 
     // Traverse the graph
     while (queue.isNotEmpty()) {
-        // Get the item at the front of the queue
+        // Peek and remove the item at the head of the queue
         val currentNode = queue.poll()
 
         // Check to make sure maxDepth is respected
@@ -93,6 +92,7 @@ fun <T> bfs_traversal(graph: Graph<T>, startNode: T, maxDepth: Int): String {
                 if (!currentNodeHasBeenVisited) {
                     visitedMap[adjacentNode] = true
                     depthMap[adjacentNode] = depthMap[currentNode]!! + 1
+                    // Add item to the tail of the queue
                     queue.add(adjacentNode)
                 }
             }
@@ -116,9 +116,8 @@ To do a depth first traversal of the graph, here's some code that uses a Stack (
 /**
  * Depth first traversal leverages a [Stack] (LIFO).
  *
- * It's possible to use recursion instead of using this iterative 
- * implementation using a [Stack]. Also, this algorithm is almost
- * the same above, except for [Stack] is LIFO and [Queue] is FIFO.
+ * It's possible to use recursion instead of using this iterative implementation using a [Stack].
+ * Also, this algorithm is almost the same above, except for [Stack] is LIFO and [Queue] is FIFO.
  *
  * [More info](https://stackoverflow.com/a/35031174/2085356).
  */
@@ -131,7 +130,7 @@ fun <T> dfs_traversal(graph: Graph<T>, startNode: T): String {
     // Create a queue for DFS
     val stack: Stack<T> = Stack()
 
-    // Init step - mark the current node as visited and enqueue it
+    // Init step - mark the current node as visited and push it to the top of the stack
     startNode.also { node ->
         stack.push(node)
         visitedNodeMap[node] = true
@@ -142,7 +141,7 @@ fun <T> dfs_traversal(graph: Graph<T>, startNode: T): String {
 
     // Traverse the graph
     while (stack.isNotEmpty()) {
-        // Get the top of the stack
+        // Pop the node off the top of the stack
         val currentNode = stack.pop()
 
         // Get all the adjacent vertices of the node. For each of them:
