@@ -2,8 +2,9 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
+- [Induction](#induction)
 - [Brute force approach](#brute-force-approach)
-- [Induction and breaking the problem down](#induction-and-breaking-the-problem-down)
+- [Recursion and breaking down the problem](#recursion-and-breaking-down-the-problem)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -70,10 +71,11 @@ data class Coins(var numberOf1s: Int = 0,
                  var numberOf11s: Int = 0) {
     override fun toString() = StringBuilder().apply {
         val result = mutableListOf<String>()
-        arrayOf(::numberOf1s, ::numberOf5s, ::numberOf7s, ::numberOf11s).forEach {
-            if (it.get() > 0)
-                result.add("#${it.name} coins = ${it.get()}")
-        }
+        arrayOf(::numberOf1s, ::numberOf5s, ::numberOf7s, ::numberOf11s)
+            .forEach {
+                if (it.get() > 0)
+                    result.add("#${it.name} coins = ${it.get()}")
+            }
         append(result.joinToString(", ", "{", "}").brightBlue())
     }.toString()
 }
@@ -93,8 +95,9 @@ problem.
 
 ```kotlin
 /**
- * Use the process of induction to figure the min number of coins it takes to come up with the
- * given [total]. The coin denominations you can used are in [coins].
+ * Use the process of induction to figure the min number of coins it takes
+ * to come up with the given [total]. The coin denominations you can used
+ * are in [coins].
  */
 fun numCoins(total: Int,
              coins: List<Int>,
