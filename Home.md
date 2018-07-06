@@ -1,11 +1,20 @@
+## Run this project
+Use `gradle run` in order to build and run this project on the command line.
+
 ## Importing this project into Jetbrains IntelliJ IDEA
 
 - This project was created using Jetbrains Idea as a Gradle and Kotlin project
 ([more info](https://www.jetbrains.com/help/idea/getting-started-with-gradle.html)).
-When you import this project into Idea as a Gradle project, make sure not to check "Offline
+    - When you import this project into Idea as a Gradle project, make sure not to check "Offline
 work" (which if checked, won't allow the gradle dependencies to be downloaded).
-
-- As of Jun 24 2018, Java 10 doesn't work w/ this gradle distribution, so you can use Java 8.
+    - As of Jun 24 2018, Java 10 doesn't work w/ this gradle distribution, so you can use Java 8.
 
 - To keep track of the progress of this project, check out the
 [projects page](https://github.com/nazmulidris/algorithms-in-kotlin/projects/2).
+
+### Subpages
+
+[[Big-O-Notation]]
+[[Graphs]]
+[[Strings]]
+[[Resources]]
