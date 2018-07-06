@@ -14,7 +14,7 @@ work" (which if checked, won't allow the gradle dependencies to be downloaded).
 
 ### Subpages
 
-[[Big-O-Notation]]
-[[Graphs]]
-[[Strings]]
-[[Resources]]
+1. [[Big-O-Notation]]
+2. [[Graphs]]
+3. [[Strings]]
+4. [[Resources]]
