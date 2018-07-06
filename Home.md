@@ -16,7 +16,7 @@ work" (which if checked, won't allow the gradle dependencies to be downloaded).
 ## Content pages
 
 1. [[Big-O-Notation]]
-2. [[Graphs]]
-3. [[Strings]]
-4. [[Resources]]
-4. [[Recursion]]
+1. [[Graphs]]
+1. [[Strings]]
+1. [[Recursion]]
+1. [[Resources]]
