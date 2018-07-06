@@ -1,5 +1,6 @@
-## Run this project
-Use `gradle run` in order to build and run this project on the command line.
+## How to run this project
+
+Type `gradle run` in order to build and run this project on the command line.
 
 ## Importing this project into Jetbrains IntelliJ IDEA
 
@@ -12,7 +13,7 @@ work" (which if checked, won't allow the gradle dependencies to be downloaded).
 - To keep track of the progress of this project, check out the
 [projects page](https://github.com/nazmulidris/algorithms-in-kotlin/projects/2).
 
-## Subpages
+## Content pages
 
 1. [[Big-O-Notation]]
 2. [[Graphs]]
