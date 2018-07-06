@@ -85,10 +85,14 @@ data class Coins(var numberOf1s: Int = 0,
 The brute force approach produced a lot of code. And the denominations of the coins that we can
 use are hardcoded. This isn't a good solution. Instead if we use induction and implement it with
 recursion, then we can do the following.
-1. Come up with the simplest case that we can solve for. 
-2. Figure out a way to call the function that you're writing w/ a smaller subset of the
-   problem. This usually entails performing some logic and then generating new arguments
-   for the same function, that break the problem down into smaller problems.
+1. Come up with the simplest case that we can solve for (that will not require recursion).
+2. Figure out a way to call the function that you're writing w/ arguments that represent
+   a smaller subset of the problem and use the return value from the function to assemble
+   the final result (whatever that may be).
+   * This usually entails performing some logic and then generating new arguments
+     for the same function, that break the problem down into smaller problems.
+   * Calls need to be made to the function (recursively) and the result from these calls
+     need to be combined into a final result somehow.
 
 Using this approach this is what the code might look like for the minimum number of coins
 problem.
