@@ -11,7 +11,7 @@ work" (which if checked, won't allow the gradle dependencies to be downloaded).
     - As of Jun 24 2018, Java 10 doesn't work w/ this gradle distribution, so you can use Java 8.
 
 - To keep track of the progress of this project, check out the
-[projects page](https://github.com/nazmulidris/algorithms-in-kotlin/projects/2).
+[projects page](https://github.com/nazmulidris/algorithms-in-kotlin/projects).
 
 ## Content pages
 
