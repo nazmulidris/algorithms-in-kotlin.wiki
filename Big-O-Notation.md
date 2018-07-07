@@ -198,8 +198,12 @@ For a more in-depth explanation take a look at their respective Wikipedia entrie
 
 ```kotlin
 fun binarySearch(item: String, list: List<String>): Boolean {
-    // exit condition
+    // exit conditions (base cases)
+    if (list.isEmpty()) {
+        return false
+    }
     if (list.size == 1) {
+        stats.comparisons++
         return list[0] == item
     }
 
