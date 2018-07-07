@@ -134,6 +134,8 @@ fun numCoins(total: Int,
 
 ## Other examples of using recursion
 
+### Quick Sort
+
 You can apply the steps above (simplest case, perform logic, split arguments into smaller
 subset of the problem) to many other examples, such as quick sort.
 
@@ -191,5 +193,34 @@ fun MutableList<Int>.swap(index1: Int, index2: Int) {
     val tmp = this[index1] // 'this' corresponds to the list
     this[index1] = this[index2]
     this[index2] = tmp
+}
+```
+
+### Binary Search
+
+```kotlin
+fun binarySearch(item: String, list: List<String>): Boolean {
+    // exit conditions (base cases)
+    if (list.isEmpty()) {
+        return false
+    }
+    if (list.size == 1) {
+        stats.comparisons++
+        return list[0] == item
+    }
+
+    // setup probe
+    val size = list.size
+    val probeIndex = size / 2
+    val probeItem = list[probeIndex]
+
+    // look for item in the middle
+    if (item == probeItem) return true    
+    // split and recurse, if not found
+    return if (item < probeItem) {
+        binarySearch(item, list.subList(0, probeIndex))
+    } else {
+        binarySearch(item, list.subList(probeIndex, size))
+    }
 }
 ```
