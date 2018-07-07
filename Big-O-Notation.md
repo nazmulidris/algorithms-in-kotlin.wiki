@@ -123,20 +123,24 @@ to the top of the list. Then it does `x+1 .. size-1` loops (for each subsequent 
 loop) to bubble the highest / lowest remaining item to the rest of the array indices.
 
 ```kotlin
-fun bubble_sort(list: MutableList<String>, stats: RuntimeStats) {
+/** O(n^2) */
+fun bubble_sort(list: MutableList<String>) {
     val size = list.size
+
     for (x in 0 until size) {
         for (y in x + 1 until size) {
-            with(list) {
-                if (get(y) < get(x)) {
-                    val larger = get(y) // save larger value
-                    val smaller = get(x) // save smaller value
-                    set(x, larger)
-                    set(y, smaller)
-                }
+            println("\tx=$x, y=$y")
+            if (list[y] < list[x]) {
+                list.swap(y, x)
             }
         }
     }
+}
+
+fun <T> MutableList<T>.swap(index1: Int, index2: Int) {
+    val tmp = this[index1] // 'this' corresponds to the list
+    this[index1] = this[index2]
+    this[index2] = tmp
 }
 ```
 
