@@ -130,3 +130,66 @@ fun numCoins(total: Int,
                  coinsUsedMap = coinsUsedMap)
 }
 ```
+
+## Other examples of using recursion
+
+You can apply the steps above (simplest case, perform logic, split arguments into smaller
+subset of the problem) to many other examples, such as quick sort.
+
+```kotlin
+/** O(n * log(n)) */
+fun quick_sort(list: MutableList<Int>,
+               startIndex: Int = 0,
+               endIndex: Int = list.size - 1) {
+    if (startIndex < endIndex) {
+        // Perform some logic to break down the problem
+        val pivotIndex = partition(list, startIndex, endIndex)
+        
+        // Recurse before pivot index
+        quick_sort(list, startIndex, pivotIndex - 1) 
+        
+        // Recurse after pivot index
+        quick_sort(list, pivotIndex + 1, endIndex) 
+    }
+}
+
+/**
+ * This function takes last element as pivot, places the pivot
+ * element at its correct position in sorted list, and places
+ * all smaller (smaller than pivot) to left of pivot and all greater
+ * elements to right of pivot 
+ */
+fun partition(list: MutableList<Int>,
+              startIndex: Int = 0,
+              endIndex: Int = list.size - 1): Int {
+    // Element to be placed at the correct position in the list
+    val pivotValue = list[endIndex]
+
+    // Index of smaller element
+    var smallerElementIndex = startIndex
+
+    // Make a single pass through the list
+    for (index in startIndex until endIndex) {
+        // If current element is smaller than equal to
+        // pivotValue then swap it w/
+        // the element at smallerElementIndex
+        val valueAtIndex = list[index]
+        if (valueAtIndex < pivotValue) {
+            list.swap(smallerElementIndex, index)
+            smallerElementIndex++
+        }
+    }
+
+    // Finally move the pivotValue into the right place on the list
+    list.swap(smallerElementIndex, endIndex)
+
+    // Return the index just after where the pivot value ended up
+    return smallerElementIndex
+}
+
+fun MutableList<Int>.swap(index1: Int, index2: Int) {
+    val tmp = this[index1] // 'this' corresponds to the list
+    this[index1] = this[index2]
+    this[index2] = tmp
+}
+```
