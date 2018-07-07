@@ -16,6 +16,12 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+To meaningfully compare algorithmic performance, we can use 
+[big O notation](https://brilliant.org/wiki/big-o-notation/) -- sometimes referred
+to as "order of growth." In short, it compares the
+[asymptotic](http://www.dictionary.com/browse/asymptotic) behavior of algorithms; that is,
+how does their performance scale as a function of the input size?
+
 ## O(1)
 An algorithm that will always execute in the same time (or space) regardless of the size of the 
 input data set.
