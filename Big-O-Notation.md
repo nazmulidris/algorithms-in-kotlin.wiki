@@ -212,9 +212,9 @@ fun binarySearch(item: String, list: List<String>): Boolean {
     val probeIndex = size / 2
     val probeItem = list[probeIndex]
 
-    if (item == probeItem) return true
-    
-    // split and recurse
+    // look for item in the middle
+    if (item == probeItem) return true    
+    // split and recurse, if not found
     return if (item < probeItem) {
         binarySearch(item, list.subList(0, probeIndex))
     } else {
