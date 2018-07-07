@@ -6,6 +6,8 @@
 - [Brute force approach](#brute-force-approach)
 - [Recursion and breaking down the problem](#recursion-and-breaking-down-the-problem)
 - [Other examples of using recursion](#other-examples-of-using-recursion)
+  - [Quick Sort](#quick-sort)
+  - [Binary Search](#binary-search)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
