@@ -17,6 +17,12 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+To meaningfully compare algorithmic performance, we can use 
+[big O notation](https://brilliant.org/wiki/big-o-notation/) -- sometimes referred
+to as "order of growth." In short, it compares the
+[asymptotic](http://www.dictionary.com/browse/asymptotic) behavior of algorithms; that is,
+how does their performance scale as a function of the input size?
+
 ## O(1)
 An algorithm that will always execute in the same time (or space) regardless of the size of the 
 input data set.
@@ -124,20 +130,24 @@ to the top of the list. Then it does `x+1 .. size-1` loops (for each subsequent 
 loop) to bubble the highest / lowest remaining item to the rest of the array indices.
 
 ```kotlin
-fun bubble_sort(list: MutableList<String>, stats: RuntimeStats) {
+/** O(n^2) */
+fun bubble_sort(list: MutableList<String>) {
     val size = list.size
+
     for (x in 0 until size) {
         for (y in x + 1 until size) {
-            with(list) {
-                if (get(y) < get(x)) {
-                    val larger = get(y) // save larger value
-                    val smaller = get(x) // save smaller value
-                    set(x, larger)
-                    set(y, smaller)
-                }
+            println("\tx=$x, y=$y")
+            if (list[y] < list[x]) {
+                list.swap(y, x)
             }
         }
     }
+}
+
+fun <T> MutableList<T>.swap(index1: Int, index2: Int) {
+    val tmp = this[index1] // 'this' corresponds to the list
+    this[index1] = this[index2]
+    this[index2] = tmp
 }
 ```
 
@@ -192,8 +202,12 @@ For a more in-depth explanation take a look at their respective Wikipedia entrie
 
 ```kotlin
 fun binarySearch(item: String, list: List<String>): Boolean {
-    // exit condition
+    // exit conditions (base cases)
+    if (list.isEmpty()) {
+        return false
+    }
     if (list.size == 1) {
+        stats.comparisons++
         return list[0] == item
     }
 
@@ -202,7 +216,9 @@ fun binarySearch(item: String, list: List<String>): Boolean {
     val probeIndex = size / 2
     val probeItem = list[probeIndex]
 
-    // split and recurse
+    // look for item in the middle
+    if (item == probeItem) return true    
+    // split and recurse, if not found
     return if (item < probeItem) {
         binarySearch(item, list.subList(0, probeIndex))
     } else {
