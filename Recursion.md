@@ -171,9 +171,8 @@ fun partition(list: MutableList<Int>,
 
     // Make a single pass through the list
     for (index in startIndex until endIndex) {
-        // If current element is smaller than equal to
-        // pivotValue then swap it w/
-        // the element at smallerElementIndex
+        // If current element is smaller than equal to pivotValue
+        // then swap it w/ the element at smallerElementIndex
         val valueAtIndex = list[index]
         if (valueAtIndex < pivotValue) {
             list.swap(smallerElementIndex, index)
