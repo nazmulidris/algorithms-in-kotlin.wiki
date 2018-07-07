@@ -10,6 +10,7 @@
   - [Bubble sort](#bubble-sort)
 - [O(2^n)](#o2%5En)
 - [O(log n)](#olog-n)
+  - [Binary Search](#binary-search)
 - [O(n * log n)](#on--log-n)
   - [Merge Sort](#merge-sort)
   - [Quick Sort](#quick-sort)
@@ -152,6 +153,9 @@ fun fib(number: Int): Int =
 ```
 
 ## O(log n)
+
+### Binary Search
+
 [Binary search](https://en.wikipedia.org/wiki/Binary_search_algorithm) is a technique used
 to search sorted data sets. It works by selecting the middle element of the data set, essentially
 the median, and compares it against a target value. 
