@@ -172,6 +172,5 @@ fun <T> dfs_traversal(graph: Graph<T>, startNode: T): String {
 
 ### Stacks and Queues
 
-![FIFO LIFO](
-https://github.com/nazmulidris/algorithms-in-kotlin.wiki/raw/master/src/common/stacks_queues.svg 
-"Stacks and Queues")
+[[https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/stacks_queues.svg|
+alt=stacks and queues]]
