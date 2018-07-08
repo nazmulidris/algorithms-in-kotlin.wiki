@@ -373,6 +373,8 @@ quick sort 2-3 times faster (on average) than merge sort for large data sets.
 ```kotlin
 /**
  * O(n * log(n))
+ * 
+ * Quick sort on average runs 2-3 times faster than [merge_sort].
  *
  * If the data is mostly pre-sorted, then the runtime performance will
  * be worse than expected, and will approach O(n^2). Ironically, the
