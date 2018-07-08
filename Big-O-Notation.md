@@ -253,7 +253,26 @@ takes advantage of merging two smaller sorted lists into a larger list.
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Merge_sort_animation2.gif"></img>
 
 ```kotlin
-/** O(n * log(n)) */
+/**
+ * O(n * log(n))
+ *
+ * This function doesn't actually do any sorting (this is performed in [merge]).
+ * - O(log(n)) -> recursively splitting the given list into smaller lists.
+ * - O(n) -> merging two pre-sorted lists quickly (the [merge] function).
+ *
+ * [Graphic depicting merge sort in action](http://bit.ly/2u1HuNp).
+ *
+ * We can also describe the steps of the algorithm a little differently:
+ *
+ * 1) Split the n elements of the list into n separate lists, each of size one.
+ * 2) Pair adjacent lists and merge them, resulting in about half as many lists
+ *    each about twice the size.
+ * 3) Repeat step 2 until you have one list of size n.
+ *
+ * After the last recursive calls, we are operating on arrays of size 1, which
+ * cannot be split any further and are trivially sorted themselves, thus giving
+ * us our base case.
+ */
 fun merge_sort(list: MutableList<String>): MutableList<String> {
     // Can't split lists anymore, so stop recursion
     val length = list.size
@@ -268,6 +287,12 @@ fun merge_sort(list: MutableList<String>): MutableList<String> {
     return merge(leftList, rightList)
 }
 
+/**
+ * In this step, the actual sorting of 2 already sorted lists occurs.
+ *
+ * The merge sort algorithm takes advantage of the fact that two sorted lists can be merged into
+ * one sorted list very quickly.
+ */
 fun merge(leftList: MutableList<String>, rightList: MutableList<String>): 
         MutableList<String> {
     val result = mutableListOf<String>()
