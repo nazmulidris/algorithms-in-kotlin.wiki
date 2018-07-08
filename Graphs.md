@@ -170,6 +170,6 @@ fun <T> dfs_traversal(graph: Graph<T>, startNode: T): String {
 }
 ```
 
-### Stacks and Queues
+## Stacks and Queues
 
 [[https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/stacks_queues.svg|alt=stacks and queues]]
