@@ -260,7 +260,7 @@ Here's the runtime of the algorithm visualized on a sample data set.
 /**
  * O(n * log(n))
  *
- * This function doesn't actually do any sorting (that's done in [merge]).
+ * This function doesn't actually do any sorting (which is done in [merge]).
  * - O(log(n)) -> recursively splitting the given list into smaller lists.
  * - O(n) -> merging two pre-sorted lists quickly (the [merge] function).
  *
