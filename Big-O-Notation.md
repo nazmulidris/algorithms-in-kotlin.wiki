@@ -290,8 +290,8 @@ fun merge_sort(list: MutableList<String>): MutableList<String> {
 /**
  * In this step, the actual sorting of 2 already sorted lists occurs.
  *
- * The merge sort algorithm takes advantage of the fact that two sorted lists can be merged into
- * one sorted list very quickly.
+ * The merge sort algorithm takes advantage of the fact that two sorted 
+ * lists can be merged into one sorted list very quickly.
  */
 fun merge(leftList: MutableList<String>, rightList: MutableList<String>): 
         MutableList<String> {
