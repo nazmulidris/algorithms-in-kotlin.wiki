@@ -2,6 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
+- [Algorithmic performance and asymptotic behavior](#algorithmic-performance-and-asymptotic-behavior)
 - [O(1)](#o1)
 - [O(n)](#on)
   - [Counting sort](#counting-sort)
@@ -17,6 +18,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+## Algorithmic performance and asymptotic behavior
 To meaningfully compare algorithmic performance, we can use 
 [big O notation](https://brilliant.org/wiki/big-o-notation/) -- sometimes referred
 to as "order of growth." In short, it compares the
