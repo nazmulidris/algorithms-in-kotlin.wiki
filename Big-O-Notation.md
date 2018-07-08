@@ -252,11 +252,15 @@ takes advantage of merging two smaller sorted lists into a larger list.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Merge_sort_animation2.gif"></img>
 
+Here's the runtime of the algorithm visualized on a sample data set.
+
+<img src="https://ds055uzetaobb.cloudfront.net/image_optimizer/ecf26f1700ce8f8a6aa757e5a67dae09579d16e4.jpg"></img>
+
 ```kotlin
 /**
  * O(n * log(n))
  *
- * This function doesn't actually do any sorting (this is performed in [merge]).
+ * This function doesn't actually do any sorting (that's done in [merge]).
  * - O(log(n)) -> recursively splitting the given list into smaller lists.
  * - O(n) -> merging two pre-sorted lists quickly (the [merge] function).
  *
