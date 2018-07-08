@@ -19,7 +19,7 @@ of any class (`T`).
 
 Here's an image of an undirected graph.
 
-<img src="https://cdncontribute.geeksforgeeks.org/wp-content/uploads/undirectedgraph.png"></img>
+[[https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/graph.svg|alt=undirected graph]]
 
 ```kotlin
 /**
