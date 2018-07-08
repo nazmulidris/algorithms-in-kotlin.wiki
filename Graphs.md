@@ -1,9 +1,11 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
+
 - [Undirected graphs](#undirected-graphs)
   - [BFS](#bfs)
   - [DFS](#dfs)
+  - [Stacks and Queues](#stacks-and-queues)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
