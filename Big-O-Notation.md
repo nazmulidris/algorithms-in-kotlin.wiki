@@ -394,10 +394,10 @@ fun partition(list: MutableList<Int>,
     // Element to be placed at the correct position in the list
     val pivotValue = list[endIndex]
 
-    // Index of smaller element
+    // Index of element smaller than pivotValue
     var smallerElementIndex = startIndex
 
-    // Make a single pass through the list
+    // Make a single pass through the list (not including endIndex)
     for (index in startIndex until endIndex) {
         // If current element is smaller than equal to pivotValue then swap it w/
         // the element at smallerElementIndex
