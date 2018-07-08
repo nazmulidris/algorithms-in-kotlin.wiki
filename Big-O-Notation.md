@@ -276,6 +276,8 @@ Here's the runtime of the algorithm visualized on a sample data set.
  * After the last recursive calls, we are operating on arrays of size 1, which
  * cannot be split any further and are trivially sorted themselves, thus giving
  * us our base case.
+ * 
+ * Please note that [quick_sort] on average runs 2-3 times faster merge sort.
  */
 fun merge_sort(list: MutableList<String>): MutableList<String> {
     // Can't split lists anymore, so stop recursion
