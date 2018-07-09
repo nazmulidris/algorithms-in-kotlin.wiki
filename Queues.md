@@ -28,8 +28,8 @@ Here's an implementation of it in Kotlin. Couple of notes on the implementation.
   (which isn't necessarily how they are laid out in the array).
 
 Here are some good resources to dive deeper into ring buffers.
-- [Tutorial](http://tutorials.jenkov.com/java-performance/ring-buffer.html).
-- [Video](https://www.youtube.com/watch?v=ia__kyuwGag).
+- [Tutorial](http://tutorials.jenkov.com/java-performance/ring-buffer.html)
+- [Video](https://www.youtube.com/watch?v=ia__kyuwGag)
 
 ```kotlin
 /**
