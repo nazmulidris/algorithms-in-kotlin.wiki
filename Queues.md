@@ -10,7 +10,7 @@
 ## Queues and stacks
 [[https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/stacks_queues.svg|alt=stacks and queues]]
 
-### Ring Buffer
+## Ring Buffer
 The ring buffer is a queue abstract data type that's implemented using a fixed size array. This
 makes it performance with additions and deletions from a runtime and memory standpoint.
 
