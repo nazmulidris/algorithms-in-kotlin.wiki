@@ -86,14 +86,12 @@ class RingBuffer<T>(val maxSize: Int = 10) {
         return tail < head
     }
 
-    override fun toString(): String = StringBuffer().apply {
-        append(
-            toList()
-                .joinToString(", ", "{", "}").blue())
-                .append(" [capacity = $capacity, H = $head, T = $tail]".yellow())
+    override fun toString(): String = StringBuilder().apply {
+        this.append(contents().joinToString(", ", "{", "}").yellow())
+        this.append(" [capacity=$capacity, H=$head, T=$tail]".blue())
     }.toString()
 
-    fun toList(): MutableList<T?> {
+    fun contents(): MutableList<T?> {
         return mutableListOf<T?>().apply {
             var itemCount = capacity
             var readIndex = head
@@ -104,6 +102,7 @@ class RingBuffer<T>(val maxSize: Int = 10) {
             }
         }
     }
+
 }
 
 class OverflowException(msg: String) : RuntimeException(msg)
