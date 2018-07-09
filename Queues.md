@@ -3,7 +3,7 @@
 
 
 - [Queues and stacks](#queues-and-stacks)
-  - [Ring Buffer](#ring-buffer)
+- [Ring Buffer](#ring-buffer)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
