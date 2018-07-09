@@ -4,6 +4,8 @@
 
 - [Queues and stacks](#queues-and-stacks)
 - [Ring Buffer](#ring-buffer)
+  - [Notes](#notes)
+  - [Resources](#resources)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -14,22 +16,7 @@
 The ring buffer is a queue abstract data type that's implemented using a fixed size array. This
 makes it performance with additions and deletions from a runtime and memory standpoint.
 
-Here's an implementation of it in Kotlin. Couple of notes on the implementation.
-- Since the array is re-used for insertions and deletions, it becomes important to be able to
-  track the usage or capacity of the array (as items are added and removed). This capacity
-  is used to determine whether the array is full or empty, and is used to iterate thru the
-  elements of the array if needed.
-- In order to cycle around the array, the head and tail indices are updated such that when
-  they hit the "end" of the internal array, they "flip" over. This means that when head reaches
-  maxSize + 1, it just goes to "0". This can be achieved easily by using the `%` operator.
-  `tail = (tail+1) % maxSize` is the equivalent of `if (tail == maxSize) tail = 0`.
-- In order to get all the elements out of the array (as a list) the `capacity` and the
-  `head` or `readIndex` is used in order to get all the elements out as we would expect
-  (which isn't necessarily how they are laid out in the array).
-
-Here are some good resources to dive deeper into ring buffers.
-- [Tutorial](http://tutorials.jenkov.com/java-performance/ring-buffer.html)
-- [Video](https://www.youtube.com/watch?v=ia__kyuwGag)
+The following is an implementation of it in Kotlin. 
 
 ```kotlin
 /**
@@ -122,3 +109,22 @@ class RingBuffer<T>(val maxSize: Int = 10) {
 class OverflowException(msg: String) : RuntimeException(msg)
 class UnderflowException(msg: String) : RuntimeException(msg)
 ```
+
+### Notes
+Here are some notes on the implementation.
+- Since the array is re-used for insertions and deletions, it becomes important to be able to
+  track the usage or capacity of the array (as items are added and removed). This capacity
+  is used to determine whether the array is full or empty, and is used to iterate thru the
+  elements of the array if needed.
+- In order to cycle around the array, the head and tail indices are updated such that when
+  they hit the "end" of the internal array, they "flip" over. This means that when head reaches
+  maxSize + 1, it just goes to "0". This can be achieved easily by using the `%` operator.
+  `tail = (tail+1) % maxSize` is the equivalent of `if (tail == maxSize) tail = 0`.
+- In order to get all the elements out of the array (as a list) the `capacity` and the
+  `head` or `readIndex` is used in order to get all the elements out as we would expect
+  (which isn't necessarily how they are laid out in the array).
+
+### Resources
+Here are some good resources to dive deeper into ring buffers.
+- [Tutorial](http://tutorials.jenkov.com/java-performance/ring-buffer.html)
+- [Video](https://www.youtube.com/watch?v=ia__kyuwGag)
