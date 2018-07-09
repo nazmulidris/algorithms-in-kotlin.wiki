@@ -14,7 +14,7 @@
 
 ## Ring Buffer
 The ring buffer is a queue abstract data type that's implemented using a fixed size array. This
-makes it performance with additions and deletions from a runtime and memory standpoint.
+makes it performant with additions and deletions from a runtime and memory standpoint.
 
 The following is an implementation of it in Kotlin. 
 
