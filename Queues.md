@@ -61,7 +61,8 @@ class RingBuffer<T>(val maxSize: Int = 10) {
 
     fun enqueue(item: T): RingBuffer<T> {
         // Check if there's space before attempting to add the item
-        if (capacity == maxSize) throw OverflowException("Can't add $item, queue is full")
+        if (capacity == maxSize) throw OverflowException(
+            "Can't add $item, queue is full")
 
         array[tail] = item
         // Loop around to the start of the array if there's a need for it
@@ -73,7 +74,8 @@ class RingBuffer<T>(val maxSize: Int = 10) {
 
     fun dequeue(): T? {
         // Check if queue is empty before attempting to remove the item
-        if (capacity == 0) throw UnderflowException("Queue is empty, can't dequeue()")
+        if (capacity == 0) throw UnderflowException(
+            "Queue is empty, can't dequeue()")
 
         val result = array[head]
         // Loop around to the start of the array if there's a need for it
@@ -98,9 +100,10 @@ class RingBuffer<T>(val maxSize: Int = 10) {
     }
 
     override fun toString(): String = StringBuffer().apply {
-        append(toList().joinToString(", ",
-                                     "{",
-                                     "}").blue()).append(" [capacity = $capacity, H = $head, T = $tail]".yellow())
+        append(
+            toList()
+                .joinToString(", ", "{", "}").blue())
+                .append(" [capacity = $capacity, H = $head, T = $tail]".yellow())
     }.toString()
 
     fun toList(): MutableList<T?> {
