@@ -10,7 +10,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Queues and stacks
-[[https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/stacks_queues.svg|alt=stacks and queues]]
+[[https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/stacks_queues.svg]]
 
 ## Ring Buffer
 The ring buffer is a queue abstract data type that's implemented using a fixed size array. This
@@ -109,8 +109,7 @@ class OverflowException(msg: String) : RuntimeException(msg)
 class UnderflowException(msg: String) : RuntimeException(msg)
 ```
 
-### Notes
-Here are some notes on the implementation.
+### Implementation notes
 - Since the `array` is re-used for insertions and deletions, it becomes important to be able to
   track the usage or `capacity` of the `array` (as items are added and removed). This `capacity`
   is used to determine whether the `array` is full or empty, and is used to iterate thru the
