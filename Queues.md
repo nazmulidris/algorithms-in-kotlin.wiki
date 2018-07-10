@@ -4,7 +4,7 @@
 
 - [Queues and stacks](#queues-and-stacks)
 - [Ring Buffer](#ring-buffer)
-  - [Notes](#notes)
+  - [Implementation notes](#implementation-notes)
   - [Resources](#resources)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
