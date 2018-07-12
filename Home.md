@@ -8,7 +8,7 @@
 1. [[Queues]]
 
 ## Screen capture of project in action
-[[https://raw.githubusercontent.com/nazmulidris/algorithms-in-kotlin/master/docs/images/algo.gif]]
+<img src="https://raw.githubusercontent.com/nazmulidris/algorithms-in-kotlin/master/docs/images/algo.gif"></img>
 
 ## How to run this project
 
