@@ -1,3 +1,15 @@
+## Content
+
+1. [[Big-O-Notation]]
+1. [[Graphs]]
+1. [[Strings]]
+1. [[Recursion]]
+1. [[Resources]]
+1. [[Queues]]
+
+## Screen capture of project in action
+[[https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/algo.gif]]
+
 ## How to run this project
 
 Type `gradle run` in order to build and run this project on the command line.
@@ -12,12 +24,3 @@ work" (which if checked, won't allow the gradle dependencies to be downloaded).
 
 - To keep track of the progress of this project, check out the
 [projects page](https://github.com/nazmulidris/algorithms-in-kotlin/projects).
-
-## Content pages
-
-1. [[Big-O-Notation]]
-1. [[Graphs]]
-1. [[Strings]]
-1. [[Recursion]]
-1. [[Resources]]
-1. [[Queues]]
