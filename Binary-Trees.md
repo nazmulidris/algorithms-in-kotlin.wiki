@@ -207,3 +207,6 @@ of the tree from left node to right node, which results in a breadth first trave
 - A `depth` field in the `Node` class is what keeps track of the number of branches from the root
 to this `Node`.
 - The `Deque` interface supports both Stack and Queue ADTs (abstract data types).
+
+## Output of the code
+[[https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/binarytreeconsole.png]]
