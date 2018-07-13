@@ -208,5 +208,5 @@ of the tree from left node to right node, which results in a breadth first trave
 to this `Node`.
 - The `Deque` interface supports both Stack and Queue ADTs (abstract data types).
 
-## Output of the code
+## Console output from running the code
 [[https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/binarytreeconsole.png]]
