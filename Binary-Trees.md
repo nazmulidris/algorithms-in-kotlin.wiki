@@ -18,7 +18,9 @@ data class Node<T>(val value: T,
                    var leftNode: Node<T>?,
                    var rightNode: Node<T>?,
                    var depth: Int = 0) {
-    fun link(left: Node<T>?, right: Node<T>?) = this.apply { linkLeft(left).linkRight(right) }
+    fun link(left: Node<T>?, right: Node<T>?) = this.apply { 
+        linkLeft(left).linkRight(right) 
+    }
 
     fun linkLeft(left: Node<T>?) = this.apply { leftNode = left }
 
@@ -68,8 +70,9 @@ fun buildTree(): Node<Char> {
 
 ```kotlin
 /**
- * A neat trick for pre-order traversals: starting from the root, go around the tree
- * counterclockwise. Print each node when you pass its left side.
+ * A neat trick for pre-order traversals: starting from the root,
+ * go around the tree counterclockwise. Print each node when you
+ * pass its left side.
  */
 fun <T> traversalPreOrder(node: Node<T>?, list: MutableList<T>) {
     if (node != null) {
@@ -80,8 +83,9 @@ fun <T> traversalPreOrder(node: Node<T>?, list: MutableList<T>) {
 }
 
 /**
- * A neat trick for in-order traversals: starting from the root, go around the tree
- * counterclockwise. Print each node when you pass its bottom side.
+ * A neat trick for in-order traversals: starting from the root,
+ * go around the tree counterclockwise. Print each node when you
+ * pass its bottom side.
  */
 fun <T> traversalInOrder(node: Node<T>?, list: MutableList<T>) {
     if (node != null) {
@@ -92,8 +96,9 @@ fun <T> traversalInOrder(node: Node<T>?, list: MutableList<T>) {
 }
 
 /**
- * A neat trick for post-order traversals: starting from the root, go around the tree
- * counterclockwise. Print each node when you pass its right side.
+ * A neat trick for post-order traversals: starting from the root,
+ * go around the tree counterclockwise. Print each node when you
+ * pass its right side.
  */
 fun <T> traversalPostOrder(node: Node<T>?, list: MutableList<T>) {
     if (node != null) {
