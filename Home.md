@@ -6,6 +6,7 @@
 1. [[Recursion]]
 1. [[Resources]]
 1. [[Queues]]
+1. [[Binary-Trees]]
 
 ## Screen capture of project in action
 [[https://raw.githubusercontent.com/nazmulidris/algorithms-in-kotlin/master/docs/images/algo.gif]]
