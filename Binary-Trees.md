@@ -10,6 +10,7 @@
   - [Notes on the implementation](#notes-on-the-implementation)
 - [BFS (breadth first search) using a Queue](#bfs-breadth-first-search-using-a-queue)
   - [Notes on the implementation](#notes-on-the-implementation-1)
+- [Console output from running the code](#console-output-from-running-the-code)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
