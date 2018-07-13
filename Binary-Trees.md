@@ -2,10 +2,14 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Queues and stacks](#queues-and-stacks)
-- [Ring Buffer](#ring-buffer)
-  - [Implementation notes](#implementation-notes)
-  - [Resources](#resources)
+- [Binary Trees](#binary-trees)
+- [Node data structure](#node-data-structure)
+- [Building the tree](#building-the-tree)
+- [Pre-order, in-order, and post-order recursive traversal](#pre-order-in-order-and-post-order-recursive-traversal)
+- [DFS (depth first search) using a Stack](#dfs-depth-first-search-using-a-stack)
+  - [Notes on the implementation](#notes-on-the-implementation)
+- [BFS (breadth first search) using a Queue](#bfs-breadth-first-search-using-a-queue)
+  - [Notes on the implementation](#notes-on-the-implementation-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
