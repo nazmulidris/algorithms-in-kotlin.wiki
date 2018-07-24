@@ -119,7 +119,7 @@ class UnderflowException(msg: String) : RuntimeException(msg)
   `maxSize + 1`, it just goes to `0`. This can be achieved easily by using the `%` operator.
   `tail = (tail+1) % maxSize` is the equivalent of `if (tail == maxSize) tail = 0`.
 - In order to get all the elements out of the `array` (as a list) the `capacity` and the
-  `head` or `readIndex` is used in order to get all the elements out as we would expect
+  `head` (or read index) is used in order to get all the elements out as we would expect
   (which isn't necessarily how they are laid out in the `array`).
 
 ### Resources
