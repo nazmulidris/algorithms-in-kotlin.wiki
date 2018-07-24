@@ -1,12 +1,12 @@
 ## Content
 
 1. [[Big-O-Notation]]
-1. [[Graphs]]
 1. [[Strings]]
-1. [[Recursion]]
-1. [[Resources]]
 1. [[Queues]]
+1. [[Recursion]]
+1. [[Graphs]]
 1. [[Binary-Trees]]
+1. [[Resources]]
 
 ## Screen capture of project in action
 [[https://raw.githubusercontent.com/nazmulidris/algorithms-in-kotlin/master/docs/images/algo.gif]]
