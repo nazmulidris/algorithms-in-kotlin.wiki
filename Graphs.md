@@ -26,20 +26,19 @@ Here's an image of an undirected graph.
  * [More info](https://www.geeksforgeeks.org/graph-and-its-representations/).
  */
 class Graph<T> {
-    val adjacencyList: MutableMap<T, LinkedList<T>> = mutableMapOf()
+    val adjacencyList: MutableMap<T, MutableSet<T>> = mutableMapOf()
 
     fun addEdge(src: T, dest: T) {
-        adjacencyList[src] = adjacencyList[src] ?: LinkedList()
+        adjacencyList[src] = adjacencyList[src] ?: mutableSetOf()
         adjacencyList[src]?.add(dest)
-        adjacencyList[dest] = adjacencyList[dest] ?: LinkedList()
+        adjacencyList[dest] = adjacencyList[dest] ?: mutableSetOf()
         adjacencyList[dest]?.add(src)
     }
 
     override fun toString(): String = StringBuffer().apply {
         for (key in adjacencyList.keys) {
             append("$key -> ")
-            append(adjacencyList[key]?.joinToString(
-                prefix = "[", postfix = "]\n"))
+            append(adjacencyList[key]?.joinToString(prefix = "[", postfix = "]\n"))
         }
     }.toString()
 }
