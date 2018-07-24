@@ -120,9 +120,9 @@ To do a depth first traversal of the graph, here's some code that uses a Stack (
 /**
  * Depth first traversal leverages a [Stack] (LIFO).
  *
- * It's possible to use recursion instead of using this iterative implementation
- * using a [Stack]. Also, this algorithm is almost the same above, except for
- * [Stack] is LIFO and [Queue] is FIFO.
+ * It's possible to use recursion instead of using this iterative 
+ * implementation using a [Stack]. Also, this algorithm is almost
+ * the same above, except for [Stack] is LIFO and [Queue] is FIFO.
  *
  * [More info](https://stackoverflow.com/a/35031174/2085356).
  */
