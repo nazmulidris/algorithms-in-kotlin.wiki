@@ -216,8 +216,7 @@ fun binarySearch(item: String, list: List<String>): Boolean {
 
     // Split and recurse
     when {
-        item == probeItem -> 
-            return true
+        item == probeItem -> return true
         item < probeItem -> return binarySearch(item, 
                                                 list.subList(0, probeIndex), 
                                                 stats)
