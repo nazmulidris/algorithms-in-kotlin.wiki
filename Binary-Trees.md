@@ -114,52 +114,6 @@ fun <T> traversalPostOrder(node: Node<T>?, list: MutableList<T>) {
 }
 ```
 
-## DFS (depth first search) using a Stack
-```kotlin
-fun <T> depthFirstTraversal(root: Node<T>): MutableList<Node<T>> {
-    val visitedMap = mutableMapOf<Node<T>, Boolean>()
-    val stack = LinkedList<Node<T>>()
-    val traversalList = mutableListOf<Node<T>>()
-
-    // Add first node
-    stack.push(root)
-
-    // Use stack to create breadth first traversal
-    while (stack.isNotEmpty()) {
-        val currentNode = stack.pop()
-        val depth = currentNode.depth
-
-        // If the currentNode key can't be found in the map, then insert it
-        visitedMap[currentNode] = visitedMap[currentNode] ?: false
-
-        if (!visitedMap[currentNode]!!) {
-            // Push right child to stack FIRST (so this will be processed LAST)
-            if (currentNode.rightNode != null)
-                stack.push(currentNode.rightNode!!.depth(depth + 1))
-
-            // Push left child to stack LAST (so this will be processed FIRST)
-            if (currentNode.leftNode != null)
-                stack.push(currentNode.leftNode!!.depth(depth + 1))
-
-            // Mark the current node visited and add to traversal list
-            visitedMap[currentNode] = true
-            traversalList.add(currentNode)
-        }
-    }
-
-    return traversalList
-}
-```
-
-### Notes on the implementation
-- The trick in the `while` loop is to leverage the LIFO nature of stack, in order to push
-the children on the right on top of the stack first, before the children on the left. Since the
-algorithm pops these items off the top of the stack, whatever was pushed last will get processed
-sooner (that what was pushed first). And this is what results in a depth first search.
-- A `depth` field in the `Node` class is what keeps track of the number of branches from the root
-to this `Node`.
-- The `Deque` interface supports both Stack and Queue ADTs (abstract data types).
-
 ## BFS (breadth first search) using a Queue
 
 ```kotlin
@@ -205,6 +159,52 @@ fun <T> breadthFirstTraversal(root: Node<T>): MutableList<Node<T>> {
 - BFS traversal of a binary tree results in a the nodes being visited in their sorted order.
 - The trick in the `while` loop is leveraging the FIFO nature of the queue and allow the traversal
 of the tree from left node to right node, which results in a breadth first traversal.
+- A `depth` field in the `Node` class is what keeps track of the number of branches from the root
+to this `Node`.
+- The `Deque` interface supports both Stack and Queue ADTs (abstract data types).
+
+## DFS (depth first search) using a Stack
+```kotlin
+fun <T> depthFirstTraversal(root: Node<T>): MutableList<Node<T>> {
+    val visitedMap = mutableMapOf<Node<T>, Boolean>()
+    val stack = LinkedList<Node<T>>()
+    val traversalList = mutableListOf<Node<T>>()
+
+    // Add first node
+    stack.push(root)
+
+    // Use stack to create breadth first traversal
+    while (stack.isNotEmpty()) {
+        val currentNode = stack.pop()
+        val depth = currentNode.depth
+
+        // If the currentNode key can't be found in the map, then insert it
+        visitedMap[currentNode] = visitedMap[currentNode] ?: false
+
+        if (!visitedMap[currentNode]!!) {
+            // Push right child to stack FIRST (so this will be processed LAST)
+            if (currentNode.rightNode != null)
+                stack.push(currentNode.rightNode!!.depth(depth + 1))
+
+            // Push left child to stack LAST (so this will be processed FIRST)
+            if (currentNode.leftNode != null)
+                stack.push(currentNode.leftNode!!.depth(depth + 1))
+
+            // Mark the current node visited and add to traversal list
+            visitedMap[currentNode] = true
+            traversalList.add(currentNode)
+        }
+    }
+
+    return traversalList
+}
+```
+
+### Notes on the implementation
+- The trick in the `while` loop is to leverage the LIFO nature of stack, in order to push
+the children on the right on top of the stack first, before the children on the left. Since the
+algorithm pops these items off the top of the stack, whatever was pushed last will get processed
+sooner (that what was pushed first). And this is what results in a depth first search.
 - A `depth` field in the `Node` class is what keeps track of the number of branches from the root
 to this `Node`.
 - The `Deque` interface supports both Stack and Queue ADTs (abstract data types).
