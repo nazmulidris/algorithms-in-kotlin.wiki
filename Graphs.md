@@ -38,7 +38,7 @@ class Graph<T> {
     override fun toString(): String = StringBuffer().apply {
         for (key in adjacencyList.keys) {
             append("$key -> ")
-            append(adjacencyList[key]?.joinToString(prefix = "[", postfix = "]\n"))
+            append(adjacencyList[key]?.joinToString(", ", "[", "]\n"))
         }
     }.toString()
 }
