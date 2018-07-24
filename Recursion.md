@@ -203,27 +203,25 @@ fun MutableList<Int>.swap(index1: Int, index2: Int) {
 
 ```kotlin
 fun binarySearch(item: String, list: List<String>): Boolean {
-    // exit conditions (base cases)
+    // Exit conditions (base cases)
     if (list.isEmpty()) {
         return false
     }
-    if (list.size == 1) {
-        stats.comparisons++
-        return list[0] == item
-    }
 
-    // setup probe
+    // Setup probe
     val size = list.size
     val probeIndex = size / 2
     val probeItem = list[probeIndex]
 
-    // look for item in the middle
-    if (item == probeItem) return true    
-    // split and recurse, if not found
-    return if (item < probeItem) {
-        binarySearch(item, list.subList(0, probeIndex))
-    } else {
-        binarySearch(item, list.subList(probeIndex, size))
+    // Does the probe match? If not, split and recurse
+    when {
+        item == probeItem -> return true
+        item < probeItem -> return binarySearch(item, 
+                                                list.subList(0, probeIndex), 
+                                                stats)
+        else -> return binarySearch(item, 
+                                    list.subList(probeIndex + 1, size), 
+                                    stats)
     }
 }
 ```
