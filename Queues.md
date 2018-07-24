@@ -123,5 +123,4 @@ class UnderflowException(msg: String) : RuntimeException(msg)
   (which isn't necessarily how they are laid out in the `array`).
 
 ### Resources
-Here are some good resources to dive deeper into ring buffers.
-- [Tutorial](http://tutorials.jenkov.com/java-performance/ring-buffer.html)
+- [Deep dive tutorial](http://tutorials.jenkov.com/java-performance/ring-buffer.html)
