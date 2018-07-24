@@ -132,7 +132,7 @@ fun <T> depthFirstTraversal(graph: Graph<T>, startNode: T): String {
         graph.adjacencyMap.keys.forEach { node -> put(node, false) }
     }
 
-    // Create a queue for DFS
+    // Create a stack for DFS
     val stack: Deque<T> = LinkedList()
 
     // Initial step -> add the startNode to the stack
