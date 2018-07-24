@@ -176,6 +176,9 @@ fun <T> dfs_traversal(graph: Graph<T>, startNode: T): String {
 }
 ```
 
+## Recursive implementation
+For a recursive implementation of BFS and DFS traversal, please refer to the [Binary-Trees] page.
+
 ## Stacks and Queues
 
 [[https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/stacks_queues.svg|alt=stacks and queues]]
