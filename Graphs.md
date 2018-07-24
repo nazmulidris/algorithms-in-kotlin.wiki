@@ -53,12 +53,15 @@ traversing the graph.
 /**
  * Breadth first traversal leverages a [Queue] (FIFO).
  */
-fun <T> breadthFirstTraversal(graph: Graph<T>, startNode: T, maxDepth: Int): String {
+fun <T> breadthFirstTraversal(graph: Graph<T>, 
+                              startNode: T, 
+                              maxDepth: Int): String {
     // Mark all the vertices / nodes as not visited
     val visitedMap = mutableMapOf<T, Boolean>().apply {
         graph.adjacencyMap.keys.forEach { node -> put(node, false) }
     }
-    // Keep track of the depth of each node, so that more than maxDepth nodes aren't visited
+    // Keep track of the depth of each node, so that more than maxDepth
+    // nodes aren't visited
     val depthMap = mutableMapOf<T, Int>().apply {
         graph.adjacencyMap.keys.forEach { node -> put(node, Int.MAX_VALUE) }
     }
@@ -117,8 +120,9 @@ To do a depth first traversal of the graph, here's some code that uses a Stack (
 /**
  * Depth first traversal leverages a [Stack] (LIFO).
  *
- * It's possible to use recursion instead of using this iterative implementation using a [Stack].
- * Also, this algorithm is almost the same above, except for [Stack] is LIFO and [Queue] is FIFO.
+ * It's possible to use recursion instead of using this iterative implementation
+ * using a [Stack]. Also, this algorithm is almost the same above, except for
+ * [Stack] is LIFO and [Queue] is FIFO.
  *
  * [More info](https://stackoverflow.com/a/35031174/2085356).
  */
