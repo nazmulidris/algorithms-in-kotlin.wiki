@@ -70,7 +70,8 @@ class Cache<T>(val type: Type, val size: Int) {
     }
     override fun toString(): String = StringBuilder().apply {
         val list = mutableListOf<String>().apply {
-            for (entry in map) add("'${entry.key}'->rank=${entry.value}".yellow())
+            for (entry in map) 
+                add("'${entry.key}'->rank=${entry.value}".yellow())
         }
         append(list.joinToString(", ", "{", "}"))
     }.toString()
