@@ -3,6 +3,7 @@
 
 
 - [CS Fundamentals](#cs-fundamentals)
+- [Data Structures](#data-structures)
 - [Math](#math)
 - [Big-O Notation](#big-o-notation)
 - [Kotlin](#kotlin)

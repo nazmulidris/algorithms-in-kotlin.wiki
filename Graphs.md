@@ -5,6 +5,7 @@
 - [Undirected graphs](#undirected-graphs)
   - [BFS](#bfs)
   - [DFS](#dfs)
+- [BFS and DFS traversal for binary trees](#bfs-and-dfs-traversal-for-binary-trees)
 - [Stacks and Queues](#stacks-and-queues)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
