@@ -209,7 +209,6 @@ fun binarySearch(item: String, list: List<String>): Boolean {
         return false
     }
     if (list.size == 1) {
-        stats.comparisons++
         return list[0] == item
     }
 
