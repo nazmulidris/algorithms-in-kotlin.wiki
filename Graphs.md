@@ -176,8 +176,8 @@ fun <T> dfs_traversal(graph: Graph<T>, startNode: T): String {
 }
 ```
 
-## Recursive implementation
-For a recursive implementation of BFS and DFS traversal, please refer to the [[Binary-Trees]] page.
+## Cleaner implementation of BFS and DFS traversal
+For a cleaner implementation of BFS and DFS traversal, please refer to the [[Binary-Trees]] page.
 
 ## Stacks and Queues
 
