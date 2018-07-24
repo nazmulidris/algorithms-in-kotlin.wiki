@@ -218,10 +218,13 @@ fun binarySearch(item: String, list: List<String>): Boolean {
     when {
         item == probeItem -> 
             return true
-        item < probeItem -> 
-            return binarySearch(item, list.subList(0, probeIndex), stats)
+        item < probeItem -> return binarySearch(item, 
+                                                list.subList(0, probeIndex), 
+                                                stats)
         else -> 
-            return binarySearch(item, list.subList(probeIndex + 1, size), stats)
+            return binarySearch(item, list.subList(probeIndex + 1, 
+                                                   size), 
+                                                   stats)
     }
 }
 ```
