@@ -68,6 +68,7 @@ class Cache<T>(val type: Type, val size: Int) {
 
         return keyToEvict
     }
+    
     override fun toString(): String = StringBuilder().apply {
         val list = mutableListOf<String>().apply {
             for (entry in map) 
