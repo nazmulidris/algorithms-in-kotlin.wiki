@@ -209,7 +209,7 @@ fun binarySearch(item: String, list: List<String>): Boolean {
         return false
     }
 
-    // setup probe
+    // Setup probe
     val size = list.size
     val probeIndex = size / 2
     val probeItem = list[probeIndex]
