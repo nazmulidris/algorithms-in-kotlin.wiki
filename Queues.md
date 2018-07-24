@@ -125,4 +125,3 @@ class UnderflowException(msg: String) : RuntimeException(msg)
 ### Resources
 Here are some good resources to dive deeper into ring buffers.
 - [Tutorial](http://tutorials.jenkov.com/java-performance/ring-buffer.html)
-- [Video](https://www.youtube.com/watch?v=ia__kyuwGag)
