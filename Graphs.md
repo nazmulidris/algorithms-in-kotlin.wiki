@@ -53,12 +53,15 @@ traversing the graph.
 /**
  * Breadth first traversal leverages a [Queue] (FIFO).
  */
-fun <T> breadthFirstTraversal(graph: Graph<T>, startNode: T, maxDepth: Int): String {
+fun <T> breadthFirstTraversal(graph: Graph<T>, 
+                              startNode: T, 
+                              maxDepth: Int): String {
     // Mark all the vertices / nodes as not visited
     val visitedMap = mutableMapOf<T, Boolean>().apply {
         graph.adjacencyList.keys.forEach { node -> put(node, false) }
     }
-    // Keep track of the depth of each node, so that more than maxDepth nodes aren't visited
+    // Keep track of the depth of each node, so that more than maxDepth nodes 
+    // aren't visited
     val depthMap = mutableMapOf<T, Int>().apply {
         graph.adjacencyList.keys.forEach { node -> put(node, Int.MAX_VALUE) }
     }
@@ -66,7 +69,8 @@ fun <T> breadthFirstTraversal(graph: Graph<T>, startNode: T, maxDepth: Int): Str
     // Create a queue for BFS
     val queue: Deque<T> = LinkedList()
 
-    // Init step - mark the current node as visited and add it to the tail of the queue
+    // Init step - mark the current node as visited and add it to the tail of
+    // the queue
     startNode.also { node ->
         // Add to the tail of the queue
         queue.add(node)
