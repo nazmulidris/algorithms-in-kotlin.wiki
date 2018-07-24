@@ -214,7 +214,7 @@ fun binarySearch(item: String, list: List<String>): Boolean {
     val probeIndex = size / 2
     val probeItem = list[probeIndex]
 
-    // Split and recurse
+    // Does the probe match? If not, split and recurse
     when {
         item == probeItem -> return true
         item < probeItem -> return binarySearch(item, 
