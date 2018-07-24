@@ -220,9 +220,9 @@ fun binarySearch(item: String, list: List<String>): Boolean {
         item < probeItem -> return binarySearch(item, 
                                                 list.subList(0, probeIndex), 
                                                 stats)
-        else -> return binarySearch(item, list.subList(probeIndex + 1, 
-                                          size), 
-                                          stats)
+        else -> return binarySearch(item, 
+                                    list.subList(probeIndex + 1, size), 
+                                    stats)
     }
 }
 ```
