@@ -204,12 +204,9 @@ For a more in-depth explanation take a look at their respective Wikipedia entrie
 
 ```kotlin
 fun binarySearch(item: String, list: List<String>): Boolean {
-    // exit conditions (base cases)
-    if (list.isEmpty()) {
+    // Exit conditions (base cases)
+    if (sortedList.isEmpty()) {
         return false
-    }
-    if (list.size == 1) {
-        return list[0] == item
     }
 
     // setup probe
@@ -217,13 +214,11 @@ fun binarySearch(item: String, list: List<String>): Boolean {
     val probeIndex = size / 2
     val probeItem = list[probeIndex]
 
-    // look for item in the middle
-    if (item == probeItem) return true    
-    // split and recurse, if not found
-    return if (item < probeItem) {
-        binarySearch(item, list.subList(0, probeIndex))
-    } else {
-        binarySearch(item, list.subList(probeIndex, size))
+    // Split and recurse
+    when {
+        item == probeItem -> return true
+        item < probeItem -> return binarySearch(item, sortedList.subList(0, probeIndex), stats)
+        else -> return binarySearch(item, sortedList.subList(probeIndex + 1, size), stats)
     }
 }
 ```
