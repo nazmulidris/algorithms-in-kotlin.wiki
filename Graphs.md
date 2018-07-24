@@ -15,7 +15,7 @@ Here's code in Kotlin that describes undirected graphs with and adjacency list t
 edges. For more info, checkout this
 [website](https://www.geeksforgeeks.org/graph-and-its-representations/). The adjacency list is
 stored in a `MutableMap`, which holds a `LinkedList` of nodes. A node / vertex in this graph can
-of any class (`T`).
+be of any class (`T`).
 
 Here's an image of an undirected graph.
 
