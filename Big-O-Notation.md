@@ -205,7 +205,7 @@ For a more in-depth explanation take a look at their respective Wikipedia entrie
 ```kotlin
 fun binarySearch(item: String, list: List<String>): Boolean {
     // Exit conditions (base cases)
-    if (sortedList.isEmpty()) {
+    if (list.isEmpty()) {
         return false
     }
 
@@ -219,9 +219,9 @@ fun binarySearch(item: String, list: List<String>): Boolean {
         item == probeItem -> 
             return true
         item < probeItem -> 
-            return binarySearch(item, sortedList.subList(0, probeIndex), stats)
+            return binarySearch(item, list.subList(0, probeIndex), stats)
         else -> 
-            return binarySearch(item, sortedList.subList(probeIndex + 1, size), stats)
+            return binarySearch(item, list.subList(probeIndex + 1, size), stats)
     }
 }
 ```
