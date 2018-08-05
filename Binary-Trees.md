@@ -54,7 +54,7 @@ data class Node<T>(val value: T,
 The tree shown in the diagram above is built in code as follows.
 ```kotlin
 /**
- * [Image of the generated tree](https://github.com/nazmulidris/algorithms-in-kotlin/blob/master/docs/images/binarytree.png)
+ * [Image of the generated tree](http://tinyurl.com/yckmlfkt)
  *        [A]
  *       /   \
  *     [B]    [C]
