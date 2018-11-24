@@ -1,6 +1,4 @@
-# This content is deprecated. Please visit 
-# [developerlife.com](https://developerlife.com/category/ComputerScience/)
-# to get the most up to date version of this content.
+# This content is deprecated. Please visit [developerlife.com](https://developerlife.com/category/ComputerScience/) to get the most up to date version of this content.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
